@@ -1,32 +1,23 @@
 [
  {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
   "topics": [
-   "audio-mixer",
+   "cpp",
+   "juce",
    "linux-audio",
-   "midi",
    "music-production",
    "open-source",
-   "rme",
-   "totalmix"
+   "plugin-manager",
+   "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T04:34:15Z",
+  "pushed": "2026-11-28T07:56:18Z",
   "release": [
-   "v0.5.5",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.5",
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
    "true"
   ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "NineLives",
-  "description": "",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T02:43:53Z",
-  "release": null,
   "shot": "docs/screenshot.png"
  },
  {
@@ -48,7 +39,7 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T02:43:10Z",
+  "pushed": "2026-11-28T06:11:31Z",
   "release": [
    "v1.9.13-preview",
    "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v1.9.13-preview",
@@ -57,8 +48,38 @@
   "shot": "docs/screenshot.png"
  },
  {
+  "name": "NineLives",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-11-28T05:56:28Z",
+  "release": null,
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-11-28T05:55:32Z",
+  "release": [
+   "v0.5.5",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.5",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "Pawphet-800",
-  "description": "Free open source cat-themed polyphonic analog-style synth in the spirit of the Pro-800 and Prophet-600. Design and sound prototype with an interactive mockup; VST3 plugin planned. By Studio 87.",
+  "description": "Free open source cat-themed polyphonic analog-style synth in the spirit of the Pro-800 and Prophet-600. VST3 and standalone, Linux, Windows and macOS. First test build available. By Studio 87.",
   "topics": [
    "synths",
    "vst3-plugin",
@@ -68,7 +89,10 @@
    "music-production-software",
    "music-production-studio",
    "music-production-tools",
-   "macos-vst"
+   "macos-vst",
+   "analog",
+   "polysynth",
+   "synthesizer"
   ],
   "license": "GNU Affero General Public License v3.0",
   "pushed": "2026-11-28T02:34:00Z",
@@ -169,27 +193,6 @@
   "pushed": "2026-11-28T00:07:37Z",
   "release": null,
   "shot": ""
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-27T23:30:10Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
  },
  {
   "name": "jt4000-vst",
