@@ -36,7 +36,7 @@ for f in os.listdir(S + "/fonts"):
     if f.endswith(".woff2"): shutil.copy(f"{S}/fonts/{f}", f"{OUT}/fonts/{f}")
 FONTCSS = open(S + "/fonts/fonts-local.css").read()
 have = {f[:-4] for f in os.listdir(f"{OUT}/img/full")}
-_ART_SLUGS = {"megasaw-xd","hypersaw-xd","hypersaw-drumlogue","super-duper-stuff","sawwiden-xd","whiskerwave-vst","provsmini-vst","mwave-fm1-linux-vst","cat-ui","claude-skills"}
+_ART_SLUGS = {"megasaw-xd","hypersaw-xd","hypersaw-drumlogue","super-duper-stuff","sawwiden-xd","provsmini-vst","mwave-fm1-linux-vst","cat-ui","claude-skills"}
 have = {h for h in have if re.sub(r"[^a-z0-9]+","-",h.lower()).strip("-") not in _ART_SLUGS}   # repos without a real screenshot use our own artwork, not an illustrated card
 TRY = json.load(open(S + "/try.json"))
 AUDIO = json.load(open(S + "/audio.json"))
@@ -274,6 +274,8 @@ PLAYCSS = """
 .phd .pr{display:flex;align-items:center;gap:10px}.xbtn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--fg);color:var(--fg);border-radius:999px;padding:9px 18px;font:700 16px 'DM Sans',sans-serif;text-decoration:none;white-space:nowrap}.xbtn:hover{background:var(--fg);color:var(--bg)}
 .play iframe{flex:1 1 auto;width:100%;border:0;background:#111;min-height:0}
 @media(max-width:640px){.phd .pt{display:none}.phd{padding:0 12px}.xbtn{padding:8px 14px}}
+.rot{display:none;flex:none;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line);color:var(--mut);font:500 14px/1.4 'DM Sans',sans-serif;text-align:center}
+@media(max-width:700px) and (orientation:portrait){.rot{display:block}}
 """
 def playpage(rn, dn, back):
     path = f"/play/{slug(rn)}/"; os.makedirs(OUT + path, exist_ok=True)
@@ -285,6 +287,7 @@ def playpage(rn, dn, back):
 <style>{CSS}{PLAYCSS}</style></head><body>
 <div class="play"><header class="phd"><a class="brand" href="/">{LOGO}STUDIO 87</a><span class="pt">{e(dn)}<small>interactive demo</small></span>
 <div class="pr"><button class="tog" id="tog" type="button" aria-label="Switch between light and dark mode">Theme</button><a class="xbtn" id="xb" href="{back}" aria-label="Close the demo and go back to {e(dn)}">&#10005; Close</a></div></header>
+<div class="rot">Tip: turn your phone sideways for a bigger view, and pinch to zoom.</div>
 <iframe id="fr" src="/try/{TRY[rn]["file"]}" title="{e(dn)} interactive demo" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div>
 <script>{TOG}
 (function(){{var back=document.getElementById('xb').getAttribute('href');function esc(e){{if(e.key==='Escape')location.href=back}}document.addEventListener('keydown',esc);
