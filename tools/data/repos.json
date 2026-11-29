@@ -1,24 +1,82 @@
 [
  {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "name": "JPurrr-8000",
+  "description": "Free open source JP-8000 style supersaw synth for trance (VST3 and standalone).",
   "topics": [
+   "audio-plugin",
    "cpp",
+   "free-vst",
    "juce",
    "linux-audio",
    "music-production",
    "open-source",
-   "plugin-manager",
-   "updater"
+   "supersaw",
+   "synthesizer",
+   "trance",
+   "vst3",
+   "jp-8000"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T07:56:18Z",
+  "pushed": "2026-11-29T00:30:29Z",
   "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
+   "v0.3.3-rc1",
+   "https://github.com/SpeakingColors/JPurrr-8000/releases/tag/v0.3.3-rc1",
    "true"
   ],
   "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Purrrverb",
+  "description": "Shimmer reverb and shimmer delay plugin (VST3 and standalone) for Linux, Windows and macOS, with a routing view. Plate, hall, shimmer and velvet reverbs. By Studio 87.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "delay",
+   "effects",
+   "free-vst",
+   "fx",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "reverb",
+   "shimmer-reverb",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-11-29T00:22:47Z",
+  "release": [
+   "v0.3.0",
+   "https://github.com/SpeakingColors/Purrrverb/releases/tag/v0.3.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "purrrvoicechannel",
+  "description": "Free open source tube channel strip for voices: tube preamp, compressor, de-esser, gate and 4 band EQ in one channel. VST3 and standalone, Linux first.",
+  "topics": [
+   "audio-plugin",
+   "channel-strip",
+   "compressor",
+   "de-esser",
+   "equalizer",
+   "free-vst",
+   "linux-audio",
+   "music-production",
+   "noise-gate",
+   "open-source",
+   "tube",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-11-29T00:19:37Z",
+  "release": [
+   "v0.1.1",
+   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.1",
+   "true"
+  ],
+  "shot": "docs/plugin-window.png"
  },
  {
   "name": "Whiskerwave-vst",
@@ -39,7 +97,7 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T06:11:31Z",
+  "pushed": "2026-11-29T00:16:33Z",
   "release": [
    "v1.9.13-preview",
    "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v1.9.13-preview",
@@ -48,31 +106,22 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "NineLives",
-  "description": "",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T05:56:28Z",
-  "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
   "topics": [
-   "audio-mixer",
+   "cpp",
+   "juce",
    "linux-audio",
-   "midi",
    "music-production",
    "open-source",
-   "rme",
-   "totalmix"
+   "plugin-manager",
+   "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T05:55:32Z",
+  "pushed": "2026-11-28T23:43:51Z",
   "release": [
-   "v0.5.5",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.5",
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -95,10 +144,59 @@
    "synthesizer"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T02:34:00Z",
+  "pushed": "2026-11-28T19:47:29Z",
+  "release": [
+   "v0.1.1",
+   "https://github.com/SpeakingColors/Pawphet-800/releases/tag/v0.1.1",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "StarDriftTVLauncher",
+  "description": "Couldn't find a TV Launcher I like, so I made one.",
+  "topics": [
+   "android-tv",
+   "google-tv",
+   "launcher",
+   "no-ads",
+   "open-source"
+  ],
+  "license": "GNU General Public License v3.0",
+  "pushed": "2026-11-28T19:10:45Z",
+  "release": null,
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "NineLives",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-11-28T17:49:28Z",
   "release": [
    "v0.1.0",
-   "https://github.com/SpeakingColors/Pawphet-800/releases/tag/v0.1.0",
+   "https://github.com/SpeakingColors/NineLives/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-11-28T05:55:32Z",
+  "release": [
+   "v0.5.5",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.5",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -147,32 +245,6 @@
   "release": [
    "v0.2.1",
    "https://github.com/SpeakingColors/Meowcorder/releases/tag/v0.2.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "JPurrr-8000",
-  "description": "Free open source JP-8000 style supersaw synth for trance (VST3 and standalone).",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "supersaw",
-   "synthesizer",
-   "trance",
-   "vst3",
-   "jp-8000"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T00:45:36Z",
-  "release": [
-   "v0.3.3-rc1",
-   "https://github.com/SpeakingColors/JPurrr-8000/releases/tag/v0.3.3-rc1",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -238,21 +310,6 @@
    "https://github.com/SpeakingColors/mx400-vst-linux/releases/tag/v0.1.2",
    "true"
   ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "StarDriftTVLauncher",
-  "description": "Couldn't find a TV Launcher I like, so I made one.",
-  "topics": [
-   "android-tv",
-   "google-tv",
-   "launcher",
-   "no-ads",
-   "open-source"
-  ],
-  "license": "GNU General Public License v3.0",
-  "pushed": "2026-11-27T16:07:18Z",
-  "release": null,
   "shot": "docs/screenshot.png"
  },
  {
@@ -354,59 +411,6 @@
    "true"
   ],
   "shot": "docs/screenshot.png"
- },
- {
-  "name": "Purrrverb",
-  "description": "Shimmer reverb and shimmer delay plugin (VST3 and standalone) for Linux, Windows and macOS, with a routing view. Plate, hall, shimmer and velvet reverbs. By Studio 87.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "delay",
-   "effects",
-   "free-vst",
-   "fx",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "reverb",
-   "shimmer-reverb",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-24T06:27:59Z",
-  "release": [
-   "v0.3.0",
-   "https://github.com/SpeakingColors/Purrrverb/releases/tag/v0.3.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "purrrvoicechannel",
-  "description": "Free open source tube channel strip for voices: tube preamp, compressor, de-esser, gate and 4 band EQ in one channel. VST3 and standalone, Linux first.",
-  "topics": [
-   "audio-plugin",
-   "channel-strip",
-   "compressor",
-   "de-esser",
-   "equalizer",
-   "free-vst",
-   "linux-audio",
-   "music-production",
-   "noise-gate",
-   "open-source",
-   "tube",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-24T05:31:39Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/plugin-window.png"
  },
  {
   "name": "mwave-fm1-linux-vst",

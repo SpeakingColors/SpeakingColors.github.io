@@ -158,9 +158,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .phd .pr{display:flex;align-items:center;gap:10px}.xbtn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--fg);color:var(--fg);border-radius:999px;padding:9px 18px;font:700 16px 'DM Sans',sans-serif;text-decoration:none;white-space:nowrap}.xbtn:hover{background:var(--fg);color:var(--bg)}
 .play iframe{flex:1 1 auto;width:100%;border:0;background:#111;min-height:0}
 @media(max-width:640px){.phd .pt{display:none}.phd{padding:0 12px}.xbtn{padding:8px 14px}}
+.rot{display:none;flex:none;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line);color:var(--mut);font:500 14px/1.4 'DM Sans',sans-serif;text-align:center}
+@media(max-width:700px) and (orientation:portrait){.rot{display:block}}
 </style></head><body>
 <div class="play"><header class="phd"><a class="brand" href="/"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V10l9 8h14l9-8v30z" fill="none" stroke="#ff6aa5" stroke-width="3.5" stroke-linejoin="round"/><circle cx="18" cy="28" r="2.4" fill="#2dd4bf"/><circle cx="30" cy="28" r="2.4" fill="#2dd4bf"/><path d="M3 30l7 1M3 36l7-2M45 30l-7 1M45 36l-7-2" stroke="#2dd4bf" stroke-width="2.2" stroke-linecap="round"/></svg>STUDIO 87</a><span class="pt">Furchild<small>interactive demo</small></span>
 <div class="pr"><button class="tog" id="tog" type="button" aria-label="Switch between light and dark mode">Theme</button><a class="xbtn" id="xb" href="/furchild/" aria-label="Close the demo and go back to Furchild">&#10005; Close</a></div></header>
+<div class="rot">Tip: turn your phone sideways for a bigger view, and pinch to zoom.</div>
 <iframe id="fr" src="/try/furchild.html" title="Furchild interactive demo" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div>
 <script>
 (function(){var b=document.getElementById('tog');if(!b)return;var r=document.documentElement;

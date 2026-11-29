@@ -37,7 +37,7 @@ Compressors, limiters, transient shaping and EQ in classic and new styles.
 - [Pawltec](https://speakingcolors.github.io/pawltec/): A tube program EQ with big, smooth lows and highs, in the Pultec style. (test build)
 - [CatRack](https://speakingcolors.github.io/catrack/): A channel strip built from Studio 87's own effects: stack up to 12 in one window. (test build)
 - [Softer Paws](https://speakingcolors.github.io/softerpaws/): A dynamic resonance suppressor that softens harsh, ringing frequencies.
-- [Nine Lives](https://speakingcolors.github.io/ninelives/): Mastering and audio repair in one plugin: an assistant matches your track to a target.
+- [Nine Lives](https://speakingcolors.github.io/ninelives/): Mastering and audio repair in one plugin: an assistant matches your track to a target. (test build)
 
 ## Saturation, distortion and tone
 
