@@ -153,6 +153,7 @@ footer{margin-top:24px;padding:28px 0 48px;color:var(--mut);font-size:15px}.fcol
 .clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:14px}
 .clip{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}.clip b{font:800 20px 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
 .clip p{margin:4px 0 12px;color:var(--mut);font-size:15.5px;line-height:1.5}.clip audio{width:100%;height:40px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin-top:12px}.ba .bl{grid-column:1/-1;font:700 14px 'DM Sans',sans-serif;color:var(--fg)}.ba label{display:block;font-size:13px;color:var(--mut)}.ba audio{margin-top:4px}@media(max-width:520px){.ba{grid-template-columns:1fr}}
 .skip{position:absolute;left:-999px;top:8px;background:var(--teal);color:#06221d;padding:8px 14px;border-radius:8px;z-index:50;font-weight:700}.skip:focus{left:8px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:8px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -327,9 +328,16 @@ for cslug, ctitle, kind, blurb, items in CATS:
                 f'<dt>Type</dt><dd>{e((kind.split(" (")[0][0].upper() + kind.split(" (")[0][1:] + " (VST3 planned)") if rn in DESIGN else kind[0].upper() + kind[1:])}</dd>'
                 + f'<dt>Source</dt><dd><a href="https://github.com/SpeakingColors/{e(rn)}">{GHICON} github.com/SpeakingColors/{e(rn)}</a></dd>')
         hear = ""
-        if rn in AUDIO and AUDIO[rn]:
-            _items = "".join(f'<div class="clip"><b>{e(c["preset"])}</b><p>{e(c.get("description",""))}</p><audio controls preload="none" src="/audio/{slug(rn)}/{e(c["file"])}"></audio></div>' for c in AUDIO[rn])
+        if rn in AUDIO and any(c.get("file") for c in AUDIO[rn]):
+            _items = "".join(f'<div class="clip"><b>{e(c["preset"])}</b><p>{e(c.get("description",""))}</p><audio controls preload="none" src="/audio/{slug(rn)}/{e(c["file"])}"></audio></div>' for c in AUDIO[rn] if c.get("file"))
             hear = f'<section><h2 class="sec">Hear it</h2><p class="sub">Short clips of factory presets. Press play.</p><div class="clips">{_items}</div></section>'
+        _ba = [c for c in (AUDIO.get(rn) or []) if c.get("after")]
+        if _ba:
+            _g = {}
+            for c in _ba: _g.setdefault(c["preset"], []).append(c)
+            _fix = (lambda t: t.replace("shimmerstuff", dn)) if rn == "Purrrverb" else (lambda t: t)
+            _items = "".join(f'<div class="clip"><b>{e(_fix(p))}</b>' + "".join(f'<div class="ba"><span class="bl">{e(c.get("source", ""))}</span><label>Before<audio controls preload="none" src="/audio/{slug(rn)}/{e(c["before"])}"></audio></label><label>After<audio controls preload="none" src="/audio/{slug(rn)}/{e(c["after"])}"></audio></label></div>' for c in cs) + '</div>' for p, cs in _g.items())
+            hear += f'<section><h2 class="sec">Hear it</h2><p class="sub">Short loops with and without {e(dn)}: press play on Before, then After. After is level matched to Before, so you hear the difference and not the volume.</p><div class="clips">{_items}</div></section>'
         status = ("Status: design mockup. The plugin is not built yet, but you can try the interface above in your browser." if rn in DESIGN else ("Status: test build. It installs and runs, but has not been checked on every machine yet." if test else ("Status: released." if rel else "Status: in development.")))
         pts = ('<div><h3 class="ph">What it does</h3><ul class="pts">' + "".join(f"<li>{e(x)}</li>" for x in cp["points"]) + "</ul></div>") if cp.get("points") else ""
         if cp.get("cta"): cta = f'<a class="btn p" href="{e(cp["cta"][1])}">{e(cp["cta"][0])}</a>'

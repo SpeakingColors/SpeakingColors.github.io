@@ -94,10 +94,15 @@ for repo in new:
     except Exception: continue
     slug = re.sub(r"[^a-z0-9]+", "-", nm.lower()).strip("-"); os.makedirs(f"{S}/audio/{slug}", exist_ok=True); keep = []
     for c in clips:
-        f = c.get("file")
-        if not f or "/" in f: continue
-        if sh(["curl", "-sfL", "-o", f"{S}/audio/{slug}/{f}", f"https://raw.githubusercontent.com/SpeakingColors/{nm}/main/docs/audio/{f}"]).returncode == 0 \
-           and os.path.getsize(f"{S}/audio/{slug}/{f}") > 1000: keep.append(c)
+        fs = [c["file"]] if c.get("file") else [c.get("before"), c.get("after")]   # a clip is one file, or a before and after pair (effects)
+        if not all(fs) or any("/" in f for f in fs): continue
+        good = True
+        for f in fs:
+            dst = f"{S}/audio/{slug}/{f}"
+            if not (os.path.exists(dst) and os.path.getsize(dst) > 1000):
+                sh(["curl", "-sfL", "-o", dst, f"https://raw.githubusercontent.com/SpeakingColors/{nm}/main/docs/audio/{f}"])
+            if not (os.path.exists(dst) and os.path.getsize(dst) > 1000): good = False
+        if good: keep.append(c)
     if keep: audio[nm] = keep
 os.makedirs(S + "/audio", exist_ok=True)
 json.dump(audio, open(S + "/audio.json", "w"), indent=1)
