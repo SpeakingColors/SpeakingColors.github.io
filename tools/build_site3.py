@@ -337,7 +337,8 @@ for cslug, ctitle, kind, blurb, items in CATS:
             for c in _ba: _g.setdefault(c["preset"], []).append(c)
             _fix = (lambda t: t.replace("shimmerstuff", dn)) if rn == "Purrrverb" else (lambda t: t)
             _items = "".join(f'<div class="clip"><b>{e(_fix(p))}</b>' + "".join(f'<div class="ba"><span class="bl">{e(c.get("source", ""))}</span><label>Before<audio controls preload="none" src="/audio/{slug(rn)}/{e(c["before"])}"></audio></label><label>After<audio controls preload="none" src="/audio/{slug(rn)}/{e(c["after"])}"></audio></label></div>' for c in cs) + '</div>' for p, cs in _g.items())
-            hear += f'<section><h2 class="sec">Hear it</h2><p class="sub">Short loops with and without {e(dn)}: press play on Before, then After. After is level matched to Before, so you hear the difference and not the volume.</p><div class="clips">{_items}</div></section>'
+            _lm = " After is level matched to Before, so you hear the difference and not the volume." if all(re.search(r"level[- ]match", c.get("description", ""), re.I) for c in _ba) else ""
+            hear += f'<section><h2 class="sec">Hear it</h2><p class="sub">Short loops with and without {e(dn)}: press play on Before, then After.{_lm}</p><div class="clips">{_items}</div></section>'
         status = ("Status: design mockup. The plugin is not built yet, but you can try the interface above in your browser." if rn in DESIGN else ("Status: test build. It installs and runs, but has not been checked on every machine yet." if test else ("Status: released." if rel else "Status: in development.")))
         pts = ('<div><h3 class="ph">What it does</h3><ul class="pts">' + "".join(f"<li>{e(x)}</li>" for x in cp["points"]) + "</ul></div>") if cp.get("points") else ""
         if cp.get("cta"): cta = f'<a class="btn p" href="{e(cp["cta"][1])}">{e(cp["cta"][0])}</a>'
