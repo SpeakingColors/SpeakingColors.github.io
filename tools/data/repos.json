@@ -1,26 +1,5 @@
 [
  {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-03T02:29:48Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "Whiskerwave-vst",
   "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
   "topics": [
@@ -39,10 +18,31 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-29T21:35:41Z",
+  "pushed": "2026-12-03T14:47:25Z",
   "release": [
-   "v0.6.0",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.6.0",
+   "v0.7.0",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-03T02:29:48Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
    "true"
   ],
   "shot": "docs/screenshot.png"
