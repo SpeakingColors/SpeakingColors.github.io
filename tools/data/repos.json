@@ -1,5 +1,26 @@
 [
  {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-03T14:54:26Z",
+  "release": [
+   "v0.5.5",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.5",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "Whiskerwave-vst",
   "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
   "topics": [
@@ -18,7 +39,7 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-03T14:47:25Z",
+  "pushed": "2026-12-03T14:52:27Z",
   "release": [
    "v0.7.0",
    "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.0",
@@ -263,27 +284,6 @@
   "release": [
    "v0.1.0",
    "https://github.com/SpeakingColors/NineLives/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T05:55:32Z",
-  "release": [
-   "v0.5.5",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.5",
    "true"
   ],
   "shot": "docs/screenshot.png"
