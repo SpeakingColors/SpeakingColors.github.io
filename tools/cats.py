@@ -7,7 +7,7 @@ CATS = [
    ("Purrrstressor","Purrrstressor"),("PunchPaw","PunchPaw"),("Clawpressor-vst","Clawpressor"),
    ("multipawcompressor","MultiPaw Compressor"),("purrrvoicechannel","Purrr Voice Channel"),("clawshaper","ClawShaper"),("Pawltec","Pawltec"),("CatRack","CatRack"),("SofterPaws","Softer Paws"),("NineLives","Nine Lives")]),
  ("tone", "Saturation, distortion and tone", "tone and saturation plugin (VST3)", "Warmth, grit, bass weight and loudness.", [
-   ("catcrusher-vst","Cat Crusher"),("FatCat","Fat Cat"),("meowbass","Meowbass"),("Meowximizer","Meowximizer")]),
+   ("catcrusher-vst","Cat Crusher"),("FatCat","Fat Cat"),("meowbass","Meowbass"),("Meowximizer","Meowximizer"),("BlackCat","Black Cat"),("ClipperClaw","Clipper Claw")]),
  ("space", "Space, rhythm and special effects", "effect plugin (VST3)", "Reverb, ducking, volume shaping, phase fixing and freeze effects.", [
    ("Purrrverb","Purrrverb"),("catspacer","Cat Spacer"),("scaredy-cat","Scaredy Cat"),("phasepaw","phasepaw"),("hairball","Hairball"),("TailChaser","Tail Chaser"),("MeowFlipper","Meow Flipper")]),
  ("dj-and-creative", "DJ and creative tools", "creative audio plugin (VST3)", "Scratch, DJ decks, sample tools and generators.", [
