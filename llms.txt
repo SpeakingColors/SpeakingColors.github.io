@@ -47,6 +47,8 @@ Warmth, grit, bass weight and loudness.
 - [Fat Cat](https://speakingcolors.github.io/fatcat/): Thick saturation that keeps the dynamics of your sound. (test build)
 - [Meowbass](https://speakingcolors.github.io/meowbass/): Make small speakers sound like they have deep bass. (test build)
 - [Meowximizer](https://speakingcolors.github.io/meowximizer/): A three-band enhancer for weight, presence and air. (test build)
+- [Black Cat](https://speakingcolors.github.io/blackcat/): A tube saturator and a six band tube EQ in one plugin. (test build)
+- [Clipper Claw](https://speakingcolors.github.io/clipperclaw/): A clipper that shows what it cuts off, so you set loudness by eye and by ear.
 
 ## Space, rhythm and special effects
 
