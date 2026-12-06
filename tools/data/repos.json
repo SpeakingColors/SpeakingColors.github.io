@@ -18,7 +18,7 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-06T01:24:05Z",
+  "pushed": "2026-12-06T02:12:00Z",
   "release": [
    "v0.7.1",
    "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.1",
@@ -31,10 +31,10 @@
   "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-06T01:22:49Z",
+  "pushed": "2026-12-06T02:05:17Z",
   "release": [
-   "v0.7.1",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.7.1",
+   "v0.8.0",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.8.0",
    "false"
   ],
   "shot": "docs/screenshot.png"
