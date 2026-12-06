@@ -4,8 +4,39 @@
   "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-05T21:59:40Z",
-  "release": null,
+  "pushed": "2026-12-05T23:49:07Z",
+  "release": [
+   "v0.6.0",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.6.0",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Whiskerwave-vst",
+  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
+  "topics": [
+   "audio-plugin",
+   "cc0",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "sound-design",
+   "synthesizer",
+   "vst3",
+   "wavetable",
+   "wavetable-synth"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-05T22:27:19Z",
+  "release": [
+   "v0.7.0",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.0",
+   "true"
+  ],
   "shot": "docs/screenshot.png"
  },
  {
@@ -87,33 +118,6 @@
   "license": "GNU Affero General Public License v3.0",
   "pushed": "2026-12-04T01:49:43Z",
   "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Whiskerwave-vst",
-  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
-  "topics": [
-   "audio-plugin",
-   "cc0",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "sound-design",
-   "synthesizer",
-   "vst3",
-   "wavetable",
-   "wavetable-synth"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-03T18:22:25Z",
-  "release": [
-   "v0.7.0",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.0",
-   "true"
-  ],
   "shot": "docs/screenshot.png"
  },
  {

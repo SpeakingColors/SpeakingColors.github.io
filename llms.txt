@@ -83,6 +83,12 @@ Editors, analysers, sample manager, mixer and the Gear Updater launcher.
 - [WhiskerMix](https://speakingcolors.github.io/whiskermix/): A TotalMix-style mixer and studio hub for Linux. (test build)
 - [Gear Updater](https://speakingcolors.github.io/gearupdater/): One app to browse, download and update all Studio 87 software. (test build)
 
+## Streaming tools
+
+Mixer, sound pads and pictures for streamers.
+
+- [Streameowr](https://speakingcolors.github.io/streameowr/): A streamer's mixer, sound pad board and picture desk in one window. (test build)
+
 ## TV apps
 
 A calmer home screen for your TV.
