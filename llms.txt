@@ -74,7 +74,7 @@ Scratch, DJ decks, sample tools and generators.
 
 ## Studio tools and apps
 
-Editors, analysers, sample manager, mixer and the Gear Updater launcher.
+Editors, analysers, sample manager, mixers, a streaming desk and the Gear Updater launcher.
 
 - [Meowcorder](https://speakingcolors.github.io/meowcorder/): Record, cut and process sound quickly in the middle of a project. (test build)
 - [Purrfect Cut](https://speakingcolors.github.io/purrfect-cut/): An audio editor and a vocal pitch tool in one install. (test build)
@@ -82,12 +82,7 @@ Editors, analysers, sample manager, mixer and the Gear Updater launcher.
 - [Whisker Scope](https://speakingcolors.github.io/whiskerscope/): See your sound: scope, spectrum and frequency analyser. (test build)
 - [WhiskerMix](https://speakingcolors.github.io/whiskermix/): A TotalMix-style mixer and studio hub for Linux. (test build)
 - [Gear Updater](https://speakingcolors.github.io/gearupdater/): One app to browse, download and update all Studio 87 software. (test build)
-
-## Streaming tools
-
-Mixer, sound pads and pictures for streamers.
-
-- [Streameowr](https://speakingcolors.github.io/streameowr/): A streamer's mixer, sound pad board and picture desk in one window. (test build)
+- [Streameowr](https://speakingcolors.github.io/streameowr/): A streamer's mixer, sound pad board and picture desk in one window.
 
 ## TV apps
 

@@ -1,18 +1,5 @@
 [
  {
-  "name": "Streameowr",
-  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-05T23:49:07Z",
-  "release": [
-   "v0.6.0",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.6.0",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "Whiskerwave-vst",
   "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
   "topics": [
@@ -31,11 +18,45 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-05T22:27:19Z",
+  "pushed": "2026-12-06T00:27:36Z",
   "release": [
-   "v0.7.0",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.0",
+   "v0.7.1",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.1",
    "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-06T00:10:43Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Streameowr",
+  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-06T00:10:38Z",
+  "release": [
+   "v0.6.1",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.6.1",
+   "false"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -68,27 +89,6 @@
   "pushed": "2026-12-05T20:07:24Z",
   "release": null,
   "shot": ""
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-05T18:05:58Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
  },
  {
   "name": "whiskermix",
