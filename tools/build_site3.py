@@ -45,7 +45,7 @@ shutil.copytree(S + "/try", OUT + "/try", dirs_exist_ok=True)
 if os.path.isdir(S + "/guide"): shutil.copytree(S + "/guide", OUT + "/img/guide", dirs_exist_ok=True)
 
 # short type label + accent per category
-LABEL = {"streaming": ("App", "teal"), "synths": ("Synth", "pink"), "dynamics": ("Dynamics", "teal"), "tone": ("Tone", "yellow"), "space": ("Effect", "teal"),
+LABEL = {"synths": ("Synth", "pink"), "dynamics": ("Dynamics", "teal"), "tone": ("Tone", "yellow"), "space": ("Effect", "teal"),
          "dj-and-creative": ("Creative", "yellow"), "studio-tools": ("Tool", "pink"), "tv-apps": ("TV app", "pink"), "hardware-controllers": ("Controller", "teal"),
          "korg-units": ("Korg unit", "yellow"), "recipe-books": ("Recipe book", "yellow"), "developers": ("Developer", "pink")}
 
@@ -254,7 +254,7 @@ def thumb(rn, dn="", kind=""):
     return (f'<img src="/img/thumb/{rn}.jpg" alt="{e(dn or rn)} screenshot" loading="lazy">' if rn in have
             else (f'<div class="art">{ART[slug(rn)]()}</div>' if slug(rn) in ART else f'<div class="tcard"><b>{e(dn or rn)}</b><small>{e(kind)}</small></div>'))
 
-FORCE_TEST = {"Streameowr"}   # released as a normal release but the release notes call it a test build
+FORCE_TEST = set()   # repos shown as a test build even when their release is not marked as a pre-release
 def is_test(rn): r = repos[rn]["release"]; return bool((r and r[2] == "true") or (r and rn in FORCE_TEST))
 
 def card(rn, dn, cslug, kind, d, grp):
@@ -264,7 +264,7 @@ def card(rn, dn, cslug, kind, d, grp):
     return (f'<a class="card" href="/{slug(rn)}/" data-grp="{grp}" data-s="{e(s)}"><div class="im">{thumb(rn, dn, kind)}</div>'
             f'<div class="tx"><b>{e(dn)}<span class="lab {col}">{lab}</span>{"<span class=badge>MOCKUP</span>" if rn in DESIGN else ("<span class=badge>TEST</span>" if is_test(rn) else "")}</b><span class="d">{e(short(d, 100))}</span></div></a>')
 
-GRP = {"streaming": "tools", "synths": "synths", "dynamics": "effects", "tone": "effects", "space": "effects", "dj-and-creative": "creative",
+GRP = {"synths": "synths", "dynamics": "effects", "tone": "effects", "space": "effects", "dj-and-creative": "creative",
        "studio-tools": "tools", "tv-apps": "tools", "recipe-books": "tools", "hardware-controllers": "controllers", "korg-units": "korg", "developers": "dev"}
 urls = ["/"]
 
@@ -319,7 +319,7 @@ for cslug, ctitle, kind, blurb, items in CATS:
                      else f'<div class="tcard"><b style="font-size:clamp(30px,4vw,44px)">{e(dn)}</b><small>{e(kind)}</small></div>')
             media = (f'<div class="try" id="demo" data-src="/try/{TRY[rn]["file"]}"{ratio_attr} data-title="{e(dn)} interactive mockup" style="aspect-ratio:{ar}">{inner}'
                      f'<button class="tbtn" type="button">&#9654; {"Open the recipe book" if rn == "SynthCookBook" else ("Open Cat FX Studio" if rn in FXSTUDIO else "Try the interface")}</button></div>'
-                     f'<p class="tnote">{"This is the recipe book itself, running in your browser. Pick a synth, set the knobs, and your recipes are saved in this browser." if rn == "SynthCookBook" else ("This is Cat FX Studio, one test page with six Cat effects: Cat Crusher, Fat Cat, Cat Spacer, Meowbass, Meowximizer and Scaredy Cat. Pick one, press play and move the controls. It is a browser preview, not the compiled plugin." if rn in FXSTUDIO else ("Interactive mockup with sample content only: click it, then use the arrow keys, Enter and Escape, as you would with a TV remote. Sound starts after the first click." if rn == "StarDriftTVLauncher" else ("This is the app's interface running in your browser, with a browser sound engine. The real app uses your sound card, and screen capture and streaming are not in the first build yet." if rn == "Streameowr" else "Interactive mockup of the interface: click and drag the controls. The real plugin makes the sound.")))} <a href="/play/{slug(rn)}/">Open full screen</a></p>')
+                     f'<p class="tnote">{"This is the recipe book itself, running in your browser. Pick a synth, set the knobs, and your recipes are saved in this browser." if rn == "SynthCookBook" else ("This is Cat FX Studio, one test page with six Cat effects: Cat Crusher, Fat Cat, Cat Spacer, Meowbass, Meowximizer and Scaredy Cat. Pick one, press play and move the controls. It is a browser preview, not the compiled plugin." if rn in FXSTUDIO else ("Interactive mockup with sample content only: click it, then use the arrow keys, Enter and Escape, as you would with a TV remote. Sound starts after the first click." if rn == "StarDriftTVLauncher" else ("This is the app's interface running in your browser, with a browser sound engine. The real app uses your sound card, and screen capture and streaming are not in the app yet." if rn == "Streameowr" else "Interactive mockup of the interface: click and drag the controls. The real plugin makes the sound.")))} <a href="/play/{slug(rn)}/">Open full screen</a></p>')
         else:
             media = shot
         _sl = [(n2, d2) for n2, d2 in items if n2 != rn and n2 in repos]

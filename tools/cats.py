@@ -13,11 +13,9 @@ CATS = [
  ("dj-and-creative", "DJ and creative tools", "creative audio plugin (VST3)", "Scratch, DJ decks, sample tools and generators.", [
    ("scratchcatfx-vst","Scratch Cat FX"),("scratchcatduo-vst","Scratch Cat Duo"),("stretch-cat-vst","Stretch Cat"),
    ("copycat-vst","Copycat"),("AI-Purrformer","AI Purrformer")]),
- ("studio-tools", "Studio tools and apps", "studio tool", "Editors, analysers, sample manager, mixer and the Gear Updater launcher.", [
+ ("studio-tools", "Studio tools and apps", "studio tool", "Editors, analysers, sample manager, mixers, a streaming desk and the Gear Updater launcher.", [
    ("Meowcorder","Meowcorder"),("purrfect-cut","Purrfect Cut"),("CATalog","CATalog"),("whiskerscope","Whisker Scope"),
-   ("whiskermix","WhiskerMix"),("gearupdater","Gear Updater")]),
- ("streaming", "Streaming tools", "streaming app for Windows, macOS and Linux", "Mixer, sound pads and pictures for streamers.", [
-   ("Streameowr","Streameowr")]),
+   ("whiskermix","WhiskerMix"),("gearupdater","Gear Updater"),("Streameowr","Streameowr")]),
  ("tv-apps", "TV apps", "Google TV app", "A calmer home screen for your TV.", [
    ("StarDriftTVLauncher","Stardrift TV Launcher")]),
  ("hardware-controllers", "Hardware controller plugins", "hardware controller plugin (VST3, Linux)", "Control your hardware synths from your DAW on Linux.", [
