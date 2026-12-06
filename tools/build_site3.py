@@ -456,6 +456,7 @@ open(OUT + "/cat-recipe-book/index.html", "w").write('<!doctype html><meta chars
 for _old, _new, _name in (("shimmerstuff", "purrrverb", "Purrrverb"), ("play/shimmerstuff", "play/purrrverb", "Purrrverb")):
     os.makedirs(OUT + "/" + _old, exist_ok=True)
     open(OUT + "/" + _old + "/index.html", "w").write('<!doctype html><meta charset="utf-8"><title>' + _name + '</title><link rel="canonical" href="' + BASE + '/' + _new.replace("play/", "") + '/"><meta http-equiv="refresh" content="0; url=/' + _new + '/"><meta name="robots" content="noindex"><a href="/' + _new + '/">' + _name + '</a>')
+open(OUT + "/CNAME", "w").write("studio87.music\n")   # custom domain for GitHub Pages; kept by the sync
 open(OUT + "/robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 open(OUT + "/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 open(OUT + "/.nojekyll", "w").write("")
