@@ -1,26 +1,5 @@
 [
  {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-06T07:41:53Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "Pawphet-800",
   "description": "Free open source cat-themed polyphonic analog-style synth in the spirit of the Pro-800 and Prophet-600. VST3 and standalone, Linux, Windows and macOS. First test build available. By Studio 87.",
   "topics": [
@@ -38,11 +17,45 @@
    "synthesizer"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-06T06:04:31Z",
+  "pushed": "2026-12-07T00:42:55Z",
+  "release": [
+   "v0.1.5",
+   "https://github.com/SpeakingColors/Pawphet-800/releases/tag/v0.1.5",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-07T00:19:34Z",
   "release": [
    "v0.1.2",
-   "https://github.com/SpeakingColors/Pawphet-800/releases/tag/v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
    "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Streameowr",
+  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-06T21:07:59Z",
+  "release": [
+   "v0.9.2",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.9.2",
+   "false"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -70,19 +83,6 @@
    "v0.7.1",
    "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.1",
    "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Streameowr",
-  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-06T04:41:56Z",
-  "release": [
-   "v0.9.0",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.9.0",
-   "false"
   ],
   "shot": "docs/screenshot.png"
  },
