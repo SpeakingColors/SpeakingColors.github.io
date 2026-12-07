@@ -1,13 +1,34 @@
 [
  {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-07T13:39:26Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "Streameowr",
   "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-07T05:49:11Z",
+  "pushed": "2026-12-07T12:02:51Z",
   "release": [
-   "v0.10.0",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.0",
+   "v0.10.1",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.1",
    "false"
   ],
   "shot": "docs/screenshot.png"
@@ -59,27 +80,6 @@
   "release": [
    "v0.1.6",
    "https://github.com/SpeakingColors/Pawphet-800/releases/tag/v0.1.6",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-07T00:19:34Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
    "true"
   ],
   "shot": "docs/screenshot.png"
