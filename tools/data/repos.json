@@ -1,12 +1,30 @@
 [
  {
-  "name": "whiskerwaveFM1",
-  "description": "",
-  "topics": [],
+  "name": "Whiskerwave-vst",
+  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
+  "topics": [
+   "audio-plugin",
+   "cc0",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "sound-design",
+   "synthesizer",
+   "vst3",
+   "wavetable",
+   "wavetable-synth"
+  ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-10T16:54:38Z",
-  "release": null,
-  "shot": ""
+  "pushed": "2026-12-11T06:41:01Z",
+  "release": [
+   "v0.7.1",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.1",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
  },
  {
   "name": "gearupdater",
@@ -21,12 +39,21 @@
    "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-10T09:45:22Z",
+  "pushed": "2026-12-11T05:57:08Z",
   "release": [
    "v0.1.2",
    "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
    "true"
   ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskerwaveFM1",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-11T05:43:57Z",
+  "release": null,
   "shot": "docs/screenshot.png"
  },
  {
@@ -89,33 +116,6 @@
   "release": [
    "v0.1.6",
    "https://github.com/SpeakingColors/Pawphet-800/releases/tag/v0.1.6",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Whiskerwave-vst",
-  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
-  "topics": [
-   "audio-plugin",
-   "cc0",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "sound-design",
-   "synthesizer",
-   "vst3",
-   "wavetable",
-   "wavetable-synth"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-06T05:57:01Z",
-  "release": [
-   "v0.7.1",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.1",
    "true"
   ],
   "shot": "docs/screenshot.png"
