@@ -1,5 +1,39 @@
 [
  {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-12T14:53:25Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Streameowr",
+  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-12T08:58:55Z",
+  "release": [
+   "v0.10.3",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.3",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "Whiskerwave-vst",
   "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
   "topics": [
@@ -27,46 +61,12 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-11T05:57:08Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "whiskerwaveFM1",
   "description": "",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
   "pushed": "2026-12-11T05:43:57Z",
   "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Streameowr",
-  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-09T05:48:59Z",
-  "release": [
-   "v0.10.1",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.1",
-   "false"
-  ],
   "shot": "docs/screenshot.png"
  },
  {
