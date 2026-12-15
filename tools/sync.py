@@ -129,7 +129,7 @@ for root, _, files in os.walk(BUILD):
             t = open(os.path.join(root, f), encoding="utf-8", errors="replace").read()
             if bad.search(t): hits.append(os.path.relpath(os.path.join(root, f), BUILD))
 if hits: problems.append("privacy-claim wording found in: " + ", ".join(hits[:6]))
-ext = re.compile(r'<(?:script|link|img|iframe)[^>]+(?:src|href)="https?://(?!speakingcolors\.github\.io|ko-fi\.com|github\.com)[^"]+', re.I)
+ext = re.compile(r'<(?:script|link|img|iframe)[^>]+(?:src|href)="https?://(?!studio87\.music|speakingcolors\.github\.io|ko-fi\.com|github\.com)[^"]+', re.I)
 exthits = [os.path.relpath(os.path.join(r, f), BUILD) for r, _, fs in os.walk(BUILD) for f in fs
            if f.endswith(".html") and ext.search(open(os.path.join(r, f), encoding="utf-8", errors="replace").read(2000000))]
 if exthits: problems.append("outside requests in: " + ", ".join(exthits[:6]))

@@ -1,7 +1,7 @@
 import json, os, html, re, sys, shutil, subprocess
 
 S = sys.argv[1]; OUT = sys.argv[2]
-BASE = "https://speakingcolors.github.io"
+BASE = "https://studio87.music"
 repos = {r["name"]: r for r in json.load(open(S + "/data/repos.json"))}
 for _k, _v in {"SynthCookBook": "A patch recipe book for synths without patch memory: Behringer Pro-1, CAT, TD-3-MO and TD-3. It draws each front panel, keeps your recipes in the browser, and works offline."}.items():
     if _k in repos: repos[_k]["description"] = _v
