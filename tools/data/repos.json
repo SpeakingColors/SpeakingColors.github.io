@@ -12,11 +12,45 @@
    "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-15T12:03:20Z",
+  "pushed": "2026-12-16T05:59:37Z",
   "release": [
    "v0.1.2",
    "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
    "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-16T02:20:36Z",
+  "release": [
+   "v0.5.6",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.6",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Streameowr",
+  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-16T02:07:57Z",
+  "release": [
+   "v0.10.5",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.5",
+   "false"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -39,7 +73,7 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-15T03:34:51Z",
+  "pushed": "2026-12-16T02:02:27Z",
   "release": [
    "v0.7.3",
    "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.3",
@@ -48,16 +82,41 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "Streameowr",
-  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
-  "topics": [],
+  "name": "SupurrrSaw-VST",
+  "description": "SupurrSaw: free open source supersaw, hoover and acid synth. VST3 plugin and standalone for Linux, Windows and macOS. JP-8000 style supersaw, built-in FX, presets.",
+  "topics": [
+   "acid",
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "hardstyle",
+   "hoover",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "standalone",
+   "supersaw",
+   "synthesizer",
+   "trance",
+   "vst3"
+  ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-15T02:09:51Z",
+  "pushed": "2026-12-16T01:57:06Z",
   "release": [
-   "v0.10.4",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.4",
+   "v0.3.31",
+   "https://github.com/SpeakingColors/SupurrrSaw-VST/releases/tag/v0.3.31",
    "false"
   ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "MeowFlipper",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-16T01:47:03Z",
+  "release": null,
   "shot": "docs/screenshot.png"
  },
  {
@@ -151,27 +210,6 @@
   "shot": ""
  },
  {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-04T02:45:34Z",
-  "release": [
-   "v0.5.5",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.5.5",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "ClipperClaw",
   "description": "An audio clipper to help improve loudness",
   "topics": [],
@@ -256,15 +294,6 @@
    "https://github.com/SpeakingColors/PunchPaw/releases/tag/v0.1.0",
    "true"
   ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "MeowFlipper",
-  "description": "",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-29T07:12:00Z",
-  "release": null,
   "shot": "docs/screenshot.png"
  },
  {
@@ -371,35 +400,6 @@
    "v0.1.0",
    "https://github.com/SpeakingColors/NineLives/releases/tag/v0.1.0",
    "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "SupurrrSaw-VST",
-  "description": "SupurrSaw: free open source supersaw, hoover and acid synth. VST3 plugin and standalone for Linux, Windows and macOS. JP-8000 style supersaw, built-in FX, presets.",
-  "topics": [
-   "acid",
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "hardstyle",
-   "hoover",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "standalone",
-   "supersaw",
-   "synthesizer",
-   "trance",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-11-28T02:30:28Z",
-  "release": [
-   "v0.3.31",
-   "https://github.com/SpeakingColors/SupurrrSaw-VST/releases/tag/v0.3.31",
-   "false"
   ],
   "shot": "docs/screenshot.png"
  },
