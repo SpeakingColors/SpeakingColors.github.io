@@ -1,24 +1,23 @@
 [
  {
-  "name": "Streameowr",
-  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-15T02:01:22Z",
-  "release": [
-   "v0.10.3",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.3",
-   "false"
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
   ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskerwaveFM1",
-  "description": "",
-  "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-15T01:51:35Z",
-  "release": null,
+  "pushed": "2026-12-15T12:03:20Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
+   "true"
+  ],
   "shot": "docs/screenshot.png"
  },
  {
@@ -40,33 +39,34 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-15T00:54:51Z",
+  "pushed": "2026-12-15T03:34:51Z",
   "release": [
-   "v0.7.2",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.2",
+   "v0.7.3",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.7.3",
    "true"
   ],
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
+  "name": "Streameowr",
+  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
+  "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-14T14:20:04Z",
+  "pushed": "2026-12-15T02:09:51Z",
   "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
+   "v0.10.4",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.4",
+   "false"
   ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskerwaveFM1",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-15T01:51:35Z",
+  "release": null,
   "shot": "docs/screenshot.png"
  },
  {
