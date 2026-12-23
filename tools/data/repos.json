@@ -1,5 +1,133 @@
 [
  {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T10:15:30Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "linux-ultranova-controller",
+  "description": "Controller plugin for the Novation UltraNova and MiniNova on Linux, with MIDI implementation notes (CC and NRPN maps).",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "midi-controller",
+   "mininova",
+   "music-production",
+   "novation",
+   "nrpn",
+   "open-source",
+   "ultranova",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T05:02:57Z",
+  "release": [
+   "v0.8.1",
+   "https://github.com/SpeakingColors/linux-ultranova-controller/releases/tag/v0.8.1",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Meowpoly",
+  "description": "kind of multi wavetable synth",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T04:24:20Z",
+  "release": [
+   "v0.4.0",
+   "https://github.com/SpeakingColors/Meowpoly/releases/tag/v0.4.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "modxm-controller-vst",
+  "description": "MIDI controller plugin (VST3 and standalone) for the Yamaha MODX M: sends and receives its CC messages from your DAW. Early build.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "midi",
+   "midi-controller",
+   "modx",
+   "music-production",
+   "open-source",
+   "synth-editor",
+   "vst3",
+   "yamaha"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T04:23:20Z",
+  "release": [
+   "v0.3.0",
+   "https://github.com/SpeakingColors/modxm-controller-vst/releases/tag/v0.3.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Cobalt8M-Controller-VST",
+  "description": "MIDI controller plugin (VST3 and standalone) for the Modal Cobalt8M: sends and receives its CC messages from your DAW. Early build.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "midi",
+   "midi-controller",
+   "music-production",
+   "open-source",
+   "synth-editor",
+   "vst3",
+   "cobalt8m",
+   "modal-electronics"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T04:02:38Z",
+  "release": [
+   "v0.2.0",
+   "https://github.com/SpeakingColors/Cobalt8M-Controller-VST/releases/tag/v0.2.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Meowdulator",
+  "description": "FM Synth VST",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T03:16:08Z",
+  "release": [
+   "v0.5.0",
+   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.5.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "purrrvoicechannel",
   "description": "Free open source tube channel strip for voices: tube preamp, compressor, de-esser, gate and 4 band EQ in one channel. VST3 and standalone, Linux first.",
   "topics": [
@@ -17,26 +145,13 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T02:59:18Z",
+  "pushed": "2026-12-23T03:08:38Z",
   "release": [
    "v0.1.4",
    "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.4",
    "true"
   ],
   "shot": "docs/plugin-window.png"
- },
- {
-  "name": "Meowdulator",
-  "description": "FM Synth VST",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T02:55:16Z",
-  "release": [
-   "v0.4.1",
-   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.4.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
  },
  {
   "name": "mx400-vst-linux",
@@ -79,54 +194,6 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "linux-ultranova-controller",
-  "description": "Controller plugin for the Novation UltraNova and MiniNova on Linux, with MIDI implementation notes (CC and NRPN maps).",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "midi-controller",
-   "mininova",
-   "music-production",
-   "novation",
-   "nrpn",
-   "open-source",
-   "ultranova",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T02:32:57Z",
-  "release": [
-   "v0.8.0",
-   "https://github.com/SpeakingColors/linux-ultranova-controller/releases/tag/v0.8.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T01:27:24Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "BlackCat",
   "description": "A blackbox type of mastering VST plugin, kinda.",
   "topics": [],
@@ -162,19 +229,6 @@
   "release": [
    "v0.3.1",
    "https://github.com/SpeakingColors/whiskerscope/releases/tag/v0.3.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Meowpoly",
-  "description": "kind of multi wavetable synth",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T00:23:48Z",
-  "release": [
-   "v0.2.0",
-   "https://github.com/SpeakingColors/Meowpoly/releases/tag/v0.2.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -826,33 +880,6 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "modxm-controller-vst",
-  "description": "MIDI controller plugin (VST3 and standalone) for the Yamaha MODX M: sends and receives its CC messages from your DAW. Early build.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "midi",
-   "midi-controller",
-   "modx",
-   "music-production",
-   "open-source",
-   "synth-editor",
-   "vst3",
-   "yamaha"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-22T22:29:17Z",
-  "release": [
-   "v0.2.1",
-   "https://github.com/SpeakingColors/modxm-controller-vst/releases/tag/v0.2.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "minilogue-xd-controller",
   "description": "MIDI controller plugin (VST3 and standalone) for the Korg minilogue xd: sends and receives its CC messages from your DAW. Early build.",
   "topics": [
@@ -1030,33 +1057,6 @@
   "release": [
    "v0.3.4",
    "https://github.com/SpeakingColors/JPurrr-8000/releases/tag/v0.3.4",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Cobalt8M-Controller-VST",
-  "description": "MIDI controller plugin (VST3 and standalone) for the Modal Cobalt8M: sends and receives its CC messages from your DAW. Early build.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "midi",
-   "midi-controller",
-   "music-production",
-   "open-source",
-   "synth-editor",
-   "vst3",
-   "cobalt8m",
-   "modal-electronics"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-22T22:28:20Z",
-  "release": [
-   "v0.2.0",
-   "https://github.com/SpeakingColors/Cobalt8M-Controller-VST/releases/tag/v0.2.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
