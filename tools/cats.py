@@ -1,7 +1,7 @@
 # category -> (title, kind phrase for <title>, blurb, [(repo, display name)])
 CATS = [
  ("synths", "Synths", "synth plugin (VST3)", "Free open source synth plugins for bass, leads, supersaws and wavetables.", [
-   ("SupurrrSaw-VST","SupurrSaw"),("PurrOne","PurrOne"),("JPurrr-8000","JPurrr-8000"),("Whiskerwave-vst","Whiskerwave"),("KickKitten","Kick Kitten"),("Pawphet-800","Pawphet-800")]),
+   ("SupurrrSaw-VST","SupurrSaw"),("PurrOne","PurrOne"),("JPurrr-8000","JPurrr-8000"),("Whiskerwave-vst","Whiskerwave"),("KickKitten","Kick Kitten"),("Pawphet-800","Pawphet-800"),("Meowpoly","MeowPoly"),("Meowdulator","Meowdulator")]),
  ("dynamics", "Compressors, limiters and EQ", "dynamics plugin (VST3)", "Compressors, limiters, transient shaping and EQ in classic and new styles.", [
    ("Apurrr2500","Apurrr2500"),("FetlinePounce","FetlinePounce"),("LapCat2A","LapCat2A"),("Furchild","Furchild"),
    ("Purrrstressor","Purrrstressor"),("PunchPaw","PunchPaw"),("Clawpressor-vst","Clawpressor"),
