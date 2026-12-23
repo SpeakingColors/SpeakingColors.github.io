@@ -1,5 +1,52 @@
 [
  {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T18:44:04Z",
+  "release": [
+   "v0.8.0",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.8.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "purrrvoicechannel",
+  "description": "Free open source tube channel strip for voices: tube preamp, compressor, de-esser, gate and 4 band EQ in one channel. VST3 and standalone, Linux first.",
+  "topics": [
+   "audio-plugin",
+   "channel-strip",
+   "compressor",
+   "de-esser",
+   "equalizer",
+   "free-vst",
+   "linux-audio",
+   "music-production",
+   "noise-gate",
+   "open-source",
+   "tube",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T18:43:57Z",
+  "release": [
+   "v0.1.6",
+   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.6",
+   "true"
+  ],
+  "shot": "docs/plugin-window.png"
+ },
+ {
   "name": "Whiskerwave-vst",
   "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
   "topics": [
@@ -18,10 +65,10 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T17:59:11Z",
+  "pushed": "2026-12-23T18:41:38Z",
   "release": [
-   "v0.9.0",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.0",
+   "v0.9.1",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.1",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -31,10 +78,10 @@
   "description": "FM Synth VST",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T17:57:47Z",
+  "pushed": "2026-12-23T18:32:31Z",
   "release": [
-   "v0.6.0",
-   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.0",
+   "v0.6.1",
+   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.1",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -128,32 +175,6 @@
    "true"
   ],
   "shot": "docs/screenshot.png"
- },
- {
-  "name": "purrrvoicechannel",
-  "description": "Free open source tube channel strip for voices: tube preamp, compressor, de-esser, gate and 4 band EQ in one channel. VST3 and standalone, Linux first.",
-  "topics": [
-   "audio-plugin",
-   "channel-strip",
-   "compressor",
-   "de-esser",
-   "equalizer",
-   "free-vst",
-   "linux-audio",
-   "music-production",
-   "noise-gate",
-   "open-source",
-   "tube",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T16:30:36Z",
-  "release": [
-   "v0.1.5",
-   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.5",
-   "true"
-  ],
-  "shot": "docs/plugin-window.png"
  },
  {
   "name": "linux-ultranova-controller",
@@ -947,27 +968,6 @@
   "release": [
    "v0.1.2",
    "https://github.com/SpeakingColors/Apurrr2500/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T02:37:06Z",
-  "release": [
-   "v0.8.0",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.8.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
