@@ -83,7 +83,7 @@ Editors, analysers, sample manager, mixers, a streaming desk and the Gear Update
 - [CATalog](https://studio87.music/catalog/): Find the right sample fast: scan, search, tag, rate and preview. (test build)
 - [Whisker Scope](https://studio87.music/whiskerscope/): See your sound: scope, spectrum and frequency analyser. (test build)
 - [WhiskerMix](https://studio87.music/whiskermix/): A TotalMix-style mixer and studio hub for Linux. (test build)
-- [Gear Updater](https://studio87.music/gearupdater/): One app to browse, download and update all Studio 87 software. (test build)
+- [Gear Updater](https://studio87.music/gearupdater/): One app to browse, download and update all Studio 87 software.
 - [Streameowr](https://studio87.music/streameowr/): A streamer's mixer, sound pad board and picture desk in one window.
 
 ## TV apps
