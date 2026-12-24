@@ -1,26 +1,5 @@
 [
  {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T00:21:00Z",
-  "release": [
-   "v0.9.1",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "purrrvoicechannel",
   "description": "Free open source tube channel strip for voices: tube preamp, compressor, de-esser, gate and 4 band EQ in one channel. VST3 and standalone, Linux first.",
   "topics": [
@@ -38,13 +17,26 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T00:20:51Z",
+  "pushed": "2026-12-24T01:43:52Z",
   "release": [
-   "v0.1.7",
-   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.7",
+   "v0.1.8",
+   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.8",
    "true"
   ],
   "shot": "docs/plugin-window.png"
+ },
+ {
+  "name": "Meowdulator",
+  "description": "FM Synth VST",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-24T01:32:20Z",
+  "release": [
+   "v0.6.3",
+   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.3",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
  },
  {
   "name": "gearupdater",
@@ -59,96 +51,10 @@
    "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T00:20:35Z",
+  "pushed": "2026-12-24T01:31:55Z",
   "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Whiskerwave-vst",
-  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
-  "topics": [
-   "audio-plugin",
-   "cc0",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "sound-design",
-   "synthesizer",
-   "vst3",
-   "wavetable",
-   "wavetable-synth"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T00:14:12Z",
-  "release": [
-   "v0.9.2",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "mx400-vst-linux",
-  "description": "Controller plugin for the MX400 on Linux. Early work in progress.",
-  "topics": [
-   "juce",
-   "linux-audio",
-   "midi-controller",
-   "open-source",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T23:59:10Z",
-  "release": [
-   "v0.2.2",
-   "https://github.com/SpeakingColors/mx400-vst-linux/releases/tag/v0.2.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Cobalt8M-Controller-VST",
-  "description": "MIDI controller plugin (VST3 and standalone) for the Modal Cobalt8M: sends and receives its CC messages from your DAW. Early build.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "midi",
-   "midi-controller",
-   "music-production",
-   "open-source",
-   "synth-editor",
-   "vst3",
-   "cobalt8m",
-   "modal-electronics"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T23:57:17Z",
-  "release": [
-   "v0.4.2",
-   "https://github.com/SpeakingColors/Cobalt8M-Controller-VST/releases/tag/v0.4.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Meowpoly",
-  "description": "kind of multi wavetable synth",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T23:02:13Z",
-  "release": [
-   "v0.7.0",
-   "https://github.com/SpeakingColors/Meowpoly/releases/tag/v0.7.0",
+   "v0.2.0",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -172,23 +78,117 @@
    "yamaha"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T22:58:40Z",
+  "pushed": "2026-12-24T01:31:52Z",
   "release": [
-   "v0.3.3",
-   "https://github.com/SpeakingColors/modxm-controller-vst/releases/tag/v0.3.3",
+   "v0.3.4",
+   "https://github.com/SpeakingColors/modxm-controller-vst/releases/tag/v0.3.4",
    "true"
   ],
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "Meowdulator",
-  "description": "FM Synth VST",
+  "name": "Meowpoly",
+  "description": "kind of multi wavetable synth",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T19:19:43Z",
+  "pushed": "2026-12-24T01:18:01Z",
   "release": [
-   "v0.6.2",
-   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.2",
+   "v0.8.0",
+   "https://github.com/SpeakingColors/Meowpoly/releases/tag/v0.8.0",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Cobalt8M-Controller-VST",
+  "description": "MIDI controller plugin (VST3 and standalone) for the Modal Cobalt8M: sends and receives its CC messages from your DAW. Early build.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "midi",
+   "midi-controller",
+   "music-production",
+   "open-source",
+   "synth-editor",
+   "vst3",
+   "cobalt8m",
+   "modal-electronics"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-24T01:00:26Z",
+  "release": [
+   "v0.4.3",
+   "https://github.com/SpeakingColors/Cobalt8M-Controller-VST/releases/tag/v0.4.3",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-24T00:58:10Z",
+  "release": [
+   "v0.9.1",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.1",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Whiskerwave-vst",
+  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
+  "topics": [
+   "audio-plugin",
+   "cc0",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "sound-design",
+   "synthesizer",
+   "vst3",
+   "wavetable",
+   "wavetable-synth"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-24T00:26:23Z",
+  "release": [
+   "v0.9.3",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.3",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "mx400-vst-linux",
+  "description": "Controller plugin for the MX400 on Linux. Early work in progress.",
+  "topics": [
+   "juce",
+   "linux-audio",
+   "midi-controller",
+   "open-source",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-23T23:59:10Z",
+  "release": [
+   "v0.2.2",
+   "https://github.com/SpeakingColors/mx400-vst-linux/releases/tag/v0.2.2",
    "true"
   ],
   "shot": "docs/screenshot.png"

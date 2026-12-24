@@ -19,7 +19,7 @@ Free open source synth plugins for bass, leads, supersaws and wavetables.
 - [Whiskerwave](https://studio87.music/whiskerwave-vst/): A wavetable synth with morphing waves and a tool to sample your own gear. (test build)
 - [Kick Kitten](https://studio87.music/kickkitten/): Design your own trance, hardstyle and hardcore kicks, from the thump to the punch. (test build)
 - [Pawphet-800](https://studio87.music/pawphet-800/): A cat-themed polyphonic analog-style synth in the spirit of the Pro-800 and Prophet-600. (test build)
-- [MeowPoly](https://studio87.music/meowpoly/): A four layer poly synth with wavetables, FM, 75 filter models and a physics pad. (test build)
+- [MeowPoly](https://studio87.music/meowpoly/): A four layer poly synth with wavetables, FM, 75 filter models and a physics pad.
 - [Meowdulator](https://studio87.music/meowdulator/): A six operator FM synth where every operator can also be a filter, folder, echo and more. (test build)
 
 ## Compressors, limiters and EQ
