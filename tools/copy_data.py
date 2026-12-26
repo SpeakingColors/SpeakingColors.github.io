@@ -140,8 +140,12 @@ COPY = {
  "points": ["Three bands, each with its own drawn volume curve", "Tempo sync or trigger from input hits", "Drag, bend and snap points, with shape presets", "Drive flavours: tube, tape, soft, transistor, fuzz and more", "Optional sidechain trigger"]},
 "phasepaw": {
  "tagline": "See whether your kick and bass fight each other, and fix it.",
- "about": "phasepaw checks the phase relationship between your kick and your bass and helps you line them up, so the low end stays solid and your mix holds together in mono. It is still a design mockup.",
- "points": ["Shows how your kick and bass line up", "Fixes phase problems between them", "Better mono compatibility"]},
+ "about": "PhasePaw listens to your kick and your bass together and shows where they push in the same direction and where they cancel out. Press Auto Align and it finds the timing and phase that keep the most low end.",
+ "points": ["Shows live how kick and bass add up or cancel", "Auto Align finds the best timing and phase", "Flip, time shift and phase, for the whole sound or per band", "Works on the bass track or on the kick track"]},
+"PurrrEQ": {
+ "tagline": "One EQ for everything: dynamic bands, saturation per band and a big live display.",
+ "about": "PurrrEQ is a parametric EQ where every band can also react to the sound and add its own colour. Boost, cut, notch or shelve, let a band move only when it is needed, and add warmth in just that range.",
+ "points": ["Eight shapes, slopes from 6 to 96 dB per octave", "Dynamic bands that work above or below a level", "Saturation per band", "Stereo, left, right, mid or side per band", "Sniff finds ringing tones for you"]},
 "hairball": {
  "tagline": "Freeze a sound, shred it into grains and turn it into something new.",
  "about": "Hairball is a grain-based sound transformer for dance, house, UK hardcore and hardstyle. Freeze any audio, play it from your keyboard like a new instrument, and mangle it with grain controls, pitch envelopes and glide. It works as an instrument or as an effect.",
