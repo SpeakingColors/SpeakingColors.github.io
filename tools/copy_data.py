@@ -125,6 +125,10 @@ COPY = {
  "tagline": "A three-band enhancer for weight, presence and air.",
  "about": "Meowximizer is a sonic enhancer: shape the bass contour, lift the mids and highs, add air, squeeze the sound OTT-style, and finish with light saturation and an output limiter.",
  "points": ["Three bands: low contour and bass, mid and high lift, air", "Optional OTT-style squeeze", "Light saturation", "Output limiter"]},
+"HotPaws": {
+ "tagline": "Heat for every range: a multiband saturator with flames that show the truth.",
+ "about": "Hot Paws Saturator splits your sound into up to six ranges and gives each one its own style and amount of heat, from soft tape to screaming fold. Let the beat of your song or the level push the drive, and keep the volume steady while the colour changes.",
+ "points": ["Up to six ranges, split and moved right on the display", "Ten styles: Tape, Tube, Hot Tube, Iron, Crunch, Fuzz, Fold, Mirror, Octave and Crush", "Dynamics, width, tone and tuned feedback per range", "Movement in time with your song or by level", "Same level keeps the loudness, so you hear the colour"]},
 # ---------------- Space, rhythm and special effects
 "Purrrverb": {
  "tagline": "Shimmering reverbs and delays that glow.",
