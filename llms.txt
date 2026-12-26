@@ -39,6 +39,7 @@ Compressors, limiters, transient shaping and EQ in classic and new styles.
 - [Pawltec](https://studio87.music/pawltec/): A tube program EQ with big, smooth lows and highs, in the Pultec style. (test build)
 - [CatRack](https://studio87.music/catrack/): A channel strip built from Studio 87's own effects: stack up to 12 in one window. (test build)
 - [Softer Paws](https://studio87.music/softerpaws/): A dynamic resonance suppressor that softens harsh, ringing frequencies. (test build)
+- [PurrrEQ](https://studio87.music/purrreq/): One EQ for everything: dynamic bands, saturation per band and a big live display.
 - [Nine Lives](https://studio87.music/ninelives/): Mastering and audio repair in one plugin: an assistant matches your track to a target. (test build)
 
 ## Saturation, distortion and tone
@@ -59,7 +60,7 @@ Reverb, ducking, volume shaping, phase fixing and freeze effects.
 - [Purrrverb](https://studio87.music/purrrverb/): Shimmering reverbs and delays that glow. (test build)
 - [Cat Spacer](https://studio87.music/catspacer/): Carve space for a lead or vocal by ducking only the frequencies that clash. (test build)
 - [Scaredy Cat](https://studio87.music/scaredy-cat/): Draw volume curves for kick pumps, trance gates and chops. (test build)
-- [phasepaw](https://studio87.music/phasepaw/): See whether your kick and bass fight each other, and fix it.
+- [PhasePaw](https://studio87.music/phasepaw/): See whether your kick and bass fight each other, and fix it. (test build)
 - [Hairball](https://studio87.music/hairball/): Freeze a sound, shred it into grains and turn it into something new. (test build)
 - [Tail Chaser](https://studio87.music/tailchaser/): Fades out the tails of reverbs, delays and room noise so your mix stays tight. (test build)
 - [Meow Flipper](https://studio87.music/meowflipper/): Builds a reverse reverb for you: a swell that lands exactly on your sound. (test build)
