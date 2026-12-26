@@ -1,123 +1,93 @@
 [
  {
-  "name": "TailChaser",
-  "description": "Free open source tail cleaner for mixes (VST3, Linux first): finds the tails of reverbs, delays and room noise and fades them out, band by band. Design mockup with a tested detection core. By Studio 87.",
-  "topics": [
-   "free-vst",
-   "free-vst-plugins",
-   "gate",
-   "linux-audio",
-   "linux-vst",
-   "music-production",
-   "music-production-studio",
-   "music-production-tools",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:20:13Z",
-  "release": [
-   "v0.1.1",
-   "https://github.com/SpeakingColors/TailChaser/releases/tag/v0.1.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "phasepaw",
-  "description": "Phase alignment plugin for kick and bass, for better mono compatibility. Free, open source, VST3.",
+  "name": "Pawltec",
+  "description": "Free open source tube program EQ plugin in the Pultec style (VST3) for Linux, Windows and macOS.",
   "topics": [
    "audio-plugin",
    "cpp",
+   "eq",
+   "equalizer",
    "free-vst",
    "juce",
    "linux-audio",
-   "mixing",
-   "mono-compatibility",
+   "mastering",
    "music-production",
    "open-source",
-   "phase-alignment",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:20:10Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/phasepaw/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "SofterPaws",
-  "description": "Free open source dynamic resonance suppressor (VST3, Linux first): turns down harsh, ringing frequencies only while they ring, with a de-esser and an external key input. Design mockup. By Studio 87.",
-  "topics": [
-   "fx",
-   "resonance-suppressor",
    "vst3",
-   "audio-plugin",
-   "free-vst",
-   "free-vst-plugins",
-   "linux-audio",
-   "music-production"
+   "tube-eq"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:20:08Z",
+  "pushed": "2026-12-26T11:56:30Z",
   "release": [
-   "v0.1.1",
-   "https://github.com/SpeakingColors/SofterPaws/releases/tag/v0.1.1",
-   "true"
+   "v0.1.3",
+   "https://github.com/SpeakingColors/Pawltec/releases/tag/v0.1.3",
+   "false"
   ],
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "MeowFlipper",
+  "name": "HotPaws",
   "description": "",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:20:06Z",
+  "pushed": "2026-12-26T11:55:22Z",
   "release": [
    "v0.1.0",
-   "https://github.com/SpeakingColors/MeowFlipper/releases/tag/v0.1.0",
-   "true"
+   "https://github.com/SpeakingColors/HotPaws/releases/tag/v0.1.0",
+   "false"
   ],
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "ClipperClaw",
-  "description": "An audio clipper to help improve loudness",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:20:04Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/ClipperClaw/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "scratchcatfx-vst",
-  "description": "Scratch effect plugin (VST3 and standalone): scratch, brake and backspin audio from your DAW, with EQ, colour and a 3 slot FX chain. Early, free and open source.",
+  "name": "LapCat2A",
+  "description": "Free open source optical compressor and limiter plugin in the LA-2A style (VST3).",
   "topics": [
    "audio-plugin",
+   "compressor",
    "cpp",
-   "dj",
-   "effects",
+   "dynamics",
    "free-vst",
-   "fx",
    "juce",
+   "limiter",
    "linux-audio",
    "music-production",
    "open-source",
-   "scratch",
-   "turntablism",
+   "vst3",
+   "la-2a",
+   "opto-compressor"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:55:10Z",
+  "release": [
+   "v0.1.3",
+   "https://github.com/SpeakingColors/LapCat2A/releases/tag/v0.1.3",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Clawpressor-vst",
+  "description": "Free open source multiband compressor and limiter VST3 for Linux. Up to 4 bands, per band limiter, drawable rhythmic gain patterns, scopes. Defaults for house, UK hardcore and hardstyle.",
+  "topics": [
+   "audio-plugin",
+   "compressor",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "limiter",
+   "linux-audio",
+   "mastering",
+   "multiband-compressor",
+   "music-production",
+   "open-source",
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:20:02Z",
+  "pushed": "2026-12-26T11:49:46Z",
   "release": [
    "v0.2.0",
-   "https://github.com/SpeakingColors/scratchcatfx-vst/releases/tag/v0.2.0",
+   "https://github.com/SpeakingColors/Clawpressor-vst/releases/tag/v0.2.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -141,7 +111,7 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:20:00Z",
+  "pushed": "2026-12-26T11:49:41Z",
   "release": [
    "v0.3.1",
    "https://github.com/SpeakingColors/scratchcatduo-vst/releases/tag/v0.3.1",
@@ -150,149 +120,28 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "purrfect-cut",
-  "description": "Audio editor and VST plugin from one install (Linux, Windows, macOS): cut, trim, fade, normalise, reverse, plus Auto-Tune style pitch pages for voices and leads. Free and open source.",
+  "name": "scratchcatfx-vst",
+  "description": "Scratch effect plugin (VST3 and standalone): scratch, brake and backspin audio from your DAW, with EQ, colour and a 3 slot FX chain. Early, free and open source.",
   "topics": [
-   "audio-editor",
    "audio-plugin",
-   "auto-tune",
    "cpp",
+   "dj",
+   "effects",
    "free-vst",
+   "fx",
    "juce",
    "linux-audio",
    "music-production",
    "open-source",
-   "pitch-correction",
-   "sampler",
-   "vst3",
-   "wave-editor"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:58Z",
-  "release": [
-   "v0.2.0",
-   "https://github.com/SpeakingColors/purrfect-cut/releases/tag/v0.2.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Meowximizer",
-  "description": "Free open source sonic enhancer, bass enhancer and exciter (VST3 and standalone) for Linux. Three bands, OTT-style squeeze, saturation and output limiter. Early.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "enhancer",
-   "exciter",
-   "free-vst",
-   "juce",
-   "limiter",
-   "linux-audio",
-   "mastering",
-   "maximizer",
-   "music-production",
-   "open-source",
+   "scratch",
+   "turntablism",
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:56Z",
-  "release": [
-   "v0.2.4",
-   "https://github.com/SpeakingColors/Meowximizer/releases/tag/v0.2.4",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Meowdulator",
-  "description": "FM Synth VST",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:53Z",
-  "release": [
-   "v0.6.6",
-   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.6",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "meowbass",
-  "description": "Free open source psychoacoustic bass enhancer (VST3 and standalone) for Linux: makes harmonics from the bass so small speakers suggest deep bass. Early.",
-  "topics": [
-   "audio-plugin",
-   "bass-enhancer",
-   "cpp",
-   "free-vst",
-   "harmonics",
-   "juce",
-   "linux-audio",
-   "mastering",
-   "mixing",
-   "music-production",
-   "open-source",
-   "vst3",
-   "psychoacoustic"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:51Z",
-  "release": [
-   "v0.2.4",
-   "https://github.com/SpeakingColors/meowbass/releases/tag/v0.2.4",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "jt4000-vst",
-  "description": "MIDI controller plugin (VST3 and standalone) for the Behringer JT-4000 (JT-4000 Micro): sends and receives its CC messages from your DAW. Early build.",
-  "topics": [
-   "audio-plugin",
-   "behringer",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "midi",
-   "midi-controller",
-   "music-production",
-   "open-source",
-   "synth-editor",
-   "vst3",
-   "jt-4000"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:50Z",
+  "pushed": "2026-12-26T11:49:36Z",
   "release": [
    "v0.2.0",
-   "https://github.com/SpeakingColors/jt4000-vst/releases/tag/v0.2.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "FatCat",
-  "description": "Free open source saturator (VST3 and standalone) for Linux, macOS and Windows that keeps the dynamics of your sound. Drive, fuzz, colour, stereo, mix.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "distortion",
-   "free-vst",
-   "fuzz",
-   "juce",
-   "linux-audio",
-   "mixing",
-   "music-production",
-   "open-source",
-   "saturation",
-   "saturator",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:47Z",
-  "release": [
-   "v0.2.4",
-   "https://github.com/SpeakingColors/FatCat/releases/tag/v0.2.4",
+   "https://github.com/SpeakingColors/scratchcatfx-vst/releases/tag/v0.2.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -316,64 +165,10 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:45Z",
+  "pushed": "2026-12-26T11:49:31Z",
   "release": [
    "v0.2.0",
    "https://github.com/SpeakingColors/copycat-vst/releases/tag/v0.2.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "catspacer",
-  "description": "Free open source spectral sidechain ducker (VST3 and standalone) for Linux: the sidechain spectrum carves gaps in the main signal so a lead and a vocal or kick share the mix. 64 bands.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "eq",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "mixing",
-   "music-production",
-   "open-source",
-   "sidechain",
-   "vst3",
-   "spectral-ducker",
-   "trackspacer-alternative"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:43Z",
-  "release": [
-   "v0.2.4",
-   "https://github.com/SpeakingColors/catspacer/releases/tag/v0.2.4",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "catcrusher-vst",
-  "description": "Free open source distortion, compressor and filter plugin (VST3 and standalone) for Linux. Tube, fold and hard clip shapers, multimode filter, live displays. Early.",
-  "topics": [
-   "audio-plugin",
-   "compressor",
-   "cpp",
-   "distortion",
-   "effects",
-   "filter",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "vst3",
-   "waveshaper"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:41Z",
-  "release": [
-   "v0.2.4",
-   "https://github.com/SpeakingColors/catcrusher-vst/releases/tag/v0.2.4",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -397,7 +192,7 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:39Z",
+  "pushed": "2026-12-26T11:49:25Z",
   "release": [
    "v0.1.0",
    "https://github.com/SpeakingColors/CATalog/releases/tag/v0.1.0",
@@ -406,29 +201,348 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "Purrrverb",
-  "description": "Shimmer reverb and shimmer delay plugin (VST3 and standalone) for Linux, Windows and macOS, with a routing view. Plate, hall, shimmer and velvet reverbs. By Studio 87.",
+  "name": "hairball",
+  "description": "Hairball: free open source grain-based audio freeze and transform plugin (VST3, instrument and FX) for dance, house, UK hardcore and hardstyle. Linux first.",
   "topics": [
    "audio-plugin",
    "cpp",
-   "delay",
    "effects",
    "free-vst",
-   "fx",
+   "freeze",
+   "granular",
+   "granular-synthesis",
    "juce",
    "linux-audio",
    "music-production",
    "open-source",
-   "reverb",
-   "shimmer-reverb",
+   "sampler",
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:37Z",
+  "pushed": "2026-12-26T11:49:20Z",
   "release": [
-   "v0.4.1",
-   "https://github.com/SpeakingColors/Purrrverb/releases/tag/v0.4.1",
+   "v0.1.1",
+   "https://github.com/SpeakingColors/hairball/releases/tag/v0.1.1",
    "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Purrrstressor",
+  "description": "Free open source compressor plugin in the Distressor style (VST3) for Linux, Windows and macOS.",
+  "topics": [
+   "audio-plugin",
+   "compressor",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "vst3",
+   "distressor"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:48:46Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/Purrrstressor/releases/tag/v0.1.2",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "PurrrEQ",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:48:08Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/PurrrEQ/releases/tag/v0.1.0",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "CatRack",
+  "description": "Channel strip plugin with 28 built-in units from the Studio 87 effects, in one all-in-one plugin.",
+  "topics": [
+   "audio-plugin",
+   "channel-strip",
+   "cpp",
+   "effects",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "mixing",
+   "music-production",
+   "open-source",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:41:27Z",
+  "release": [
+   "v0.1.4",
+   "https://github.com/SpeakingColors/CatRack/releases/tag/v0.1.4",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "PunchPaw",
+  "description": "Free open source kick and drum limiter plugin (VST3) for Linux, Windows and macOS.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "kick",
+   "limiter",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "vst3",
+   "drum-limiter"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:41:23Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/PunchPaw/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Furchild",
+  "description": "Free open source variable-mu tube compressor plugin in the Fairchild style (VST3).",
+  "topics": [
+   "audio-plugin",
+   "compressor",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "limiter",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "tube-compressor",
+   "vst3",
+   "variable-mu"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:41:09Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/Furchild/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "FetlinePounce",
+  "description": "Free open source FET compressor plugin in the style of the 1176 (VST3) for Linux, Windows and macOS.",
+  "topics": [
+   "1176",
+   "audio-plugin",
+   "compressor",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "limiter",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "vst3",
+   "fet-compressor"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:41:05Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/FetlinePounce/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Apurrr2500",
+  "description": "Free open source bus compressor plugin (VST3) for Linux, Windows and macOS.",
+  "topics": [
+   "audio-plugin",
+   "bus-compressor",
+   "compressor",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "mastering",
+   "music-production",
+   "open-source",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:41:01Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/Apurrr2500/releases/tag/v0.1.2",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "multipawcompressor",
+  "description": "Free open source multiband compressor and limiter with multiband sidechain in one plugin (VST3), Linux first. Test build.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "limiter",
+   "linux-audio",
+   "multiband-compressor",
+   "music-production",
+   "open-source",
+   "sidechain",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:40:58Z",
+  "release": [
+   "v0.1.3",
+   "https://github.com/SpeakingColors/multipawcompressor/releases/tag/v0.1.3",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "clawshaper",
+  "description": "Multiband transient shaper with limiter (VST3).",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "dynamics",
+   "free-vst",
+   "juce",
+   "limiter",
+   "linux-audio",
+   "multiband",
+   "music-production",
+   "open-source",
+   "transient-shaper",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:40:55Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/clawshaper/releases/tag/v0.1.2",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:32:53Z",
+  "release": [
+   "v0.2.5",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.5",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "jt4000-vst",
+  "description": "MIDI controller plugin (VST3 and standalone) for the Behringer JT-4000 (JT-4000 Micro): sends and receives its CC messages from your DAW. Early build.",
+  "topics": [
+   "audio-plugin",
+   "behringer",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "midi",
+   "midi-controller",
+   "music-production",
+   "open-source",
+   "synth-editor",
+   "vst3",
+   "jt-4000"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:38Z",
+  "release": [
+   "v0.2.0",
+   "https://github.com/SpeakingColors/jt4000-vst/releases/tag/v0.2.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Whiskerwave-vst",
+  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
+  "topics": [
+   "audio-plugin",
+   "cc0",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "sound-design",
+   "synthesizer",
+   "vst3",
+   "wavetable",
+   "wavetable-synth"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:19Z",
+  "release": [
+   "v0.9.8",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.8",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "TailChaser",
+  "description": "Free open source tail cleaner for mixes (VST3, Linux first): finds the tails of reverbs, delays and room noise and fades them out, band by band. Design mockup with a tested detection core. By Studio 87.",
+  "topics": [
+   "free-vst",
+   "free-vst-plugins",
+   "gate",
+   "linux-audio",
+   "linux-vst",
+   "music-production",
+   "music-production-studio",
+   "music-production-tools",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:13Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/TailChaser/releases/tag/v0.1.2",
+   "false"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -451,13 +565,292 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:35Z",
+  "pushed": "2026-12-26T11:24:11Z",
   "release": [
-   "v0.3.0",
-   "https://github.com/SpeakingColors/stretch-cat-vst/releases/tag/v0.3.0",
-   "true"
+   "v0.3.2",
+   "https://github.com/SpeakingColors/stretch-cat-vst/releases/tag/v0.3.2",
+   "false"
   ],
   "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "SofterPaws",
+  "description": "Free open source dynamic resonance suppressor (VST3, Linux first): turns down harsh, ringing frequencies only while they ring, with a de-esser and an external key input. Design mockup. By Studio 87.",
+  "topics": [
+   "fx",
+   "resonance-suppressor",
+   "vst3",
+   "audio-plugin",
+   "free-vst",
+   "free-vst-plugins",
+   "linux-audio",
+   "music-production"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:09Z",
+  "release": [
+   "v0.1.2",
+   "https://github.com/SpeakingColors/SofterPaws/releases/tag/v0.1.2",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "scaredy-cat",
+  "description": "Free open source volume shaper plugin (VST3 and standalone): three bands with drawn volume curves for kick pumps, trance gates and chops. Tempo synced.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "gate",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "sidechain",
+   "vst3",
+   "kickstart-alternative",
+   "trance-gate",
+   "volume-shaper"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:07Z",
+  "release": [
+   "v0.2.7",
+   "https://github.com/SpeakingColors/scaredy-cat/releases/tag/v0.2.7",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Purrrverb",
+  "description": "Shimmer reverb and shimmer delay plugin (VST3 and standalone) for Linux, Windows and macOS, with a routing view. Plate, hall, shimmer and velvet reverbs. By Studio 87.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "delay",
+   "effects",
+   "free-vst",
+   "fx",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "reverb",
+   "shimmer-reverb",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:05Z",
+  "release": [
+   "v0.4.2",
+   "https://github.com/SpeakingColors/Purrrverb/releases/tag/v0.4.2",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "phasepaw",
+  "description": "Phase alignment plugin for kick and bass, for better mono compatibility. Free, open source, VST3.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "mixing",
+   "mono-compatibility",
+   "music-production",
+   "open-source",
+   "phase-alignment",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:03Z",
+  "release": [
+   "v0.1.1",
+   "https://github.com/SpeakingColors/phasepaw/releases/tag/v0.1.1",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Meowximizer",
+  "description": "Free open source sonic enhancer, bass enhancer and exciter (VST3 and standalone) for Linux. Three bands, OTT-style squeeze, saturation and output limiter. Early.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "enhancer",
+   "exciter",
+   "free-vst",
+   "juce",
+   "limiter",
+   "linux-audio",
+   "mastering",
+   "maximizer",
+   "music-production",
+   "open-source",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:24:00Z",
+  "release": [
+   "v0.2.6",
+   "https://github.com/SpeakingColors/Meowximizer/releases/tag/v0.2.6",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "MeowFlipper",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:23:58Z",
+  "release": [
+   "v0.1.1",
+   "https://github.com/SpeakingColors/MeowFlipper/releases/tag/v0.1.1",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "meowbass",
+  "description": "Free open source psychoacoustic bass enhancer (VST3 and standalone) for Linux: makes harmonics from the bass so small speakers suggest deep bass. Early.",
+  "topics": [
+   "audio-plugin",
+   "bass-enhancer",
+   "cpp",
+   "free-vst",
+   "harmonics",
+   "juce",
+   "linux-audio",
+   "mastering",
+   "mixing",
+   "music-production",
+   "open-source",
+   "vst3",
+   "psychoacoustic"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:23:56Z",
+  "release": [
+   "v0.2.6",
+   "https://github.com/SpeakingColors/meowbass/releases/tag/v0.2.6",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "FatCat",
+  "description": "Free open source saturator (VST3 and standalone) for Linux, macOS and Windows that keeps the dynamics of your sound. Drive, fuzz, colour, stereo, mix.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "distortion",
+   "free-vst",
+   "fuzz",
+   "juce",
+   "linux-audio",
+   "mixing",
+   "music-production",
+   "open-source",
+   "saturation",
+   "saturator",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:23:54Z",
+  "release": [
+   "v0.2.6",
+   "https://github.com/SpeakingColors/FatCat/releases/tag/v0.2.6",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "ClipperClaw",
+  "description": "An audio clipper to help improve loudness",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:23:52Z",
+  "release": [
+   "v0.1.1",
+   "https://github.com/SpeakingColors/ClipperClaw/releases/tag/v0.1.1",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "catspacer",
+  "description": "Free open source spectral sidechain ducker (VST3 and standalone) for Linux: the sidechain spectrum carves gaps in the main signal so a lead and a vocal or kick share the mix. 64 bands.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "eq",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "mixing",
+   "music-production",
+   "open-source",
+   "sidechain",
+   "vst3",
+   "spectral-ducker",
+   "trackspacer-alternative"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:23:50Z",
+  "release": [
+   "v0.2.6",
+   "https://github.com/SpeakingColors/catspacer/releases/tag/v0.2.6",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "catcrusher-vst",
+  "description": "Free open source distortion, compressor and filter plugin (VST3 and standalone) for Linux. Tube, fold and hard clip shapers, multimode filter, live displays. Early.",
+  "topics": [
+   "audio-plugin",
+   "compressor",
+   "cpp",
+   "distortion",
+   "effects",
+   "filter",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "vst3",
+   "waveshaper"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:23:48Z",
+  "release": [
+   "v0.2.6",
+   "https://github.com/SpeakingColors/catcrusher-vst/releases/tag/v0.2.6",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "cat-ui",
+  "description": "Shared JUCE look and feel for the Studio 87 cat plugins: wood side cheeks, knobs, header, resizable from every corner and edge with locked aspect ratio.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "gui",
+   "juce",
+   "open-source",
+   "ui",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:22:58Z",
+  "release": null,
+  "shot": ""
  },
  {
   "name": "purrrvoicechannel",
@@ -477,11 +870,11 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:33Z",
+  "pushed": "2026-12-26T11:20:57Z",
   "release": [
-   "v0.1.8",
-   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.8",
-   "true"
+   "v0.1.10",
+   "https://github.com/SpeakingColors/purrrvoicechannel/releases/tag/v0.1.10",
+   "false"
   ],
   "shot": "docs/plugin-window.png"
  },
@@ -490,10 +883,149 @@
   "description": "A blackbox type of mastering VST plugin, kinda.",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:31Z",
+  "pushed": "2026-12-26T11:20:45Z",
   "release": [
-   "v1.0.3",
-   "https://github.com/SpeakingColors/BlackCat/releases/tag/v1.0.3",
+   "v1.0.5",
+   "https://github.com/SpeakingColors/BlackCat/releases/tag/v1.0.5",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "KickKitten",
+  "description": "Free open source trance kick maker (VST3 and standalone).",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "kick-drum",
+   "kick-generator",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "trance",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:20:40Z",
+  "release": [
+   "v0.2.3",
+   "https://github.com/SpeakingColors/KickKitten/releases/tag/v0.2.3",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T11:15:26Z",
+  "release": [
+   "v0.9.7",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.7",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "JPurrr-8000",
+  "description": "Free open source JP-8000 style supersaw synth for trance (VST3 and standalone).",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "supersaw",
+   "synthesizer",
+   "trance",
+   "vst3",
+   "jp-8000"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T10:53:26Z",
+  "release": [
+   "v0.3.6",
+   "https://github.com/SpeakingColors/JPurrr-8000/releases/tag/v0.3.6",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Meowdulator",
+  "description": "FM Synth VST",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T10:17:55Z",
+  "release": [
+   "v0.6.7",
+   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.7",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskerscope",
+  "description": "Whisker Scope: free open source analyser plugin (VST3 and standalone): scope, spectrum and frequency analyzer from Studio 87.",
+  "topics": [
+   "analyzer",
+   "audio-analysis",
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "metering",
+   "music-production",
+   "open-source",
+   "oscilloscope",
+   "spectrum-analyzer",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T09:56:39Z",
+  "release": [
+   "v0.3.1",
+   "https://github.com/SpeakingColors/whiskerscope/releases/tag/v0.3.1",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "purrfect-cut",
+  "description": "Audio editor and VST plugin from one install (Linux, Windows, macOS): cut, trim, fade, normalise, reverse, plus Auto-Tune style pitch pages for voices and leads. Free and open source.",
+  "topics": [
+   "audio-editor",
+   "audio-plugin",
+   "auto-tune",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "pitch-correction",
+   "sampler",
+   "vst3",
+   "wave-editor"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T09:56:37Z",
+  "release": [
+   "v0.2.0",
+   "https://github.com/SpeakingColors/purrfect-cut/releases/tag/v0.2.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -509,7 +1041,7 @@
    "open-source"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:29Z",
+  "pushed": "2026-12-26T09:56:08Z",
   "release": [
    "v0.2.1",
    "https://github.com/SpeakingColors/Meowcorder/releases/tag/v0.2.1",
@@ -535,7 +1067,7 @@
    "synthesizer"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:26Z",
+  "pushed": "2026-12-26T09:56:06Z",
   "release": [
    "v0.1.6",
    "https://github.com/SpeakingColors/Pawphet-800/releases/tag/v0.1.6",
@@ -544,41 +1076,14 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "Meowpoly",
-  "description": "kind of multi wavetable synth",
+  "name": "NineLives",
+  "description": "",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:24Z",
+  "pushed": "2026-12-26T09:56:03Z",
   "release": [
-   "v0.8.0",
-   "https://github.com/SpeakingColors/Meowpoly/releases/tag/v0.8.0",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Whiskerwave-vst",
-  "description": "Free open source wavetable synth VST3 for Linux: morphing wavetable oscillators, layered voices, mod matrix, built-in FX, sample your own hardware into wavetables. CC0 waves.",
-  "topics": [
-   "audio-plugin",
-   "cc0",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "sound-design",
-   "synthesizer",
-   "vst3",
-   "wavetable",
-   "wavetable-synth"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:22Z",
-  "release": [
-   "v0.9.8",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.8",
+   "v0.1.0",
+   "https://github.com/SpeakingColors/NineLives/releases/tag/v0.1.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -602,7 +1107,7 @@
    "mono-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:20Z",
+  "pushed": "2026-12-26T09:55:59Z",
   "release": [
    "v0.7.1",
    "https://github.com/SpeakingColors/PurrOne/releases/tag/v0.7.1",
@@ -611,360 +1116,33 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "KickKitten",
-  "description": "Free open source trance kick maker (VST3 and standalone).",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "kick-drum",
-   "kick-generator",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "trance",
-   "vst3"
-  ],
+  "name": "Meowpoly",
+  "description": "kind of multi wavetable synth",
+  "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:18Z",
+  "pushed": "2026-12-26T09:43:11Z",
   "release": [
-   "v0.2.1",
-   "https://github.com/SpeakingColors/KickKitten/releases/tag/v0.2.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Clawpressor-vst",
-  "description": "Free open source multiband compressor and limiter VST3 for Linux. Up to 4 bands, per band limiter, drawable rhythmic gain patterns, scopes. Defaults for house, UK hardcore and hardstyle.",
-  "topics": [
-   "audio-plugin",
-   "compressor",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "limiter",
-   "linux-audio",
-   "mastering",
-   "multiband-compressor",
-   "music-production",
-   "open-source",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:16Z",
-  "release": [
-   "v0.2.0",
-   "https://github.com/SpeakingColors/Clawpressor-vst/releases/tag/v0.2.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "scaredy-cat",
-  "description": "Free open source volume shaper plugin (VST3 and standalone): three bands with drawn volume curves for kick pumps, trance gates and chops. Tempo synced.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "gate",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "sidechain",
-   "vst3",
-   "kickstart-alternative",
-   "trance-gate",
-   "volume-shaper"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:14Z",
-  "release": [
-   "v0.2.5",
-   "https://github.com/SpeakingColors/scaredy-cat/releases/tag/v0.2.5",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskerscope",
-  "description": "Whisker Scope: free open source analyser plugin (VST3 and standalone): scope, spectrum and frequency analyzer from Studio 87.",
-  "topics": [
-   "analyzer",
-   "audio-analysis",
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "metering",
-   "music-production",
-   "open-source",
-   "oscilloscope",
-   "spectrum-analyzer",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:12Z",
-  "release": [
-   "v0.3.1",
-   "https://github.com/SpeakingColors/whiskerscope/releases/tag/v0.3.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "hairball",
-  "description": "Hairball: free open source grain-based audio freeze and transform plugin (VST3, instrument and FX) for dance, house, UK hardcore and hardstyle. Linux first.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "effects",
-   "free-vst",
-   "freeze",
-   "granular",
-   "granular-synthesis",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "sampler",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:10Z",
-  "release": [
-   "v0.1.1",
-   "https://github.com/SpeakingColors/hairball/releases/tag/v0.1.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "CatRack",
-  "description": "Channel strip plugin with 28 built-in units from the Studio 87 effects, in one all-in-one plugin.",
-  "topics": [
-   "audio-plugin",
-   "channel-strip",
-   "cpp",
-   "effects",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "mixing",
-   "music-production",
-   "open-source",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:08Z",
-  "release": [
-   "v0.1.4",
-   "https://github.com/SpeakingColors/CatRack/releases/tag/v0.1.4",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Pawltec",
-  "description": "Free open source tube program EQ plugin in the Pultec style (VST3) for Linux, Windows and macOS.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "eq",
-   "equalizer",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "mastering",
-   "music-production",
-   "open-source",
-   "vst3",
-   "tube-eq"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:06Z",
-  "release": [
-   "v0.1.1",
-   "https://github.com/SpeakingColors/Pawltec/releases/tag/v0.1.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Apurrr2500",
-  "description": "Free open source bus compressor plugin (VST3) for Linux, Windows and macOS.",
-  "topics": [
-   "audio-plugin",
-   "bus-compressor",
-   "compressor",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "mastering",
-   "music-production",
-   "open-source",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:03Z",
-  "release": [
-   "v0.1.2",
-   "https://github.com/SpeakingColors/Apurrr2500/releases/tag/v0.1.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "LapCat2A",
-  "description": "Free open source optical compressor and limiter plugin in the LA-2A style (VST3).",
-  "topics": [
-   "audio-plugin",
-   "compressor",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "limiter",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "vst3",
-   "la-2a",
-   "opto-compressor"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:19:01Z",
-  "release": [
-   "v0.1.1",
-   "https://github.com/SpeakingColors/LapCat2A/releases/tag/v0.1.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "FetlinePounce",
-  "description": "Free open source FET compressor plugin in the style of the 1176 (VST3) for Linux, Windows and macOS.",
-  "topics": [
-   "1176",
-   "audio-plugin",
-   "compressor",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "limiter",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "vst3",
-   "fet-compressor"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:18:59Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/FetlinePounce/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Furchild",
-  "description": "Free open source variable-mu tube compressor plugin in the Fairchild style (VST3).",
-  "topics": [
-   "audio-plugin",
-   "compressor",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "limiter",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "tube-compressor",
-   "vst3",
-   "variable-mu"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:18:57Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/Furchild/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "PunchPaw",
-  "description": "Free open source kick and drum limiter plugin (VST3) for Linux, Windows and macOS.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "kick",
-   "limiter",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "vst3",
-   "drum-limiter"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:18:55Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/PunchPaw/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:15:28Z",
-  "release": [
-   "v0.2.5",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.5",
+   "v0.8.0",
+   "https://github.com/SpeakingColors/Meowpoly/releases/tag/v0.8.0",
    "false"
   ],
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "name": "mx400-vst-linux",
+  "description": "Controller plugin for the MX400 on Linux. Early work in progress.",
   "topics": [
-   "audio-mixer",
+   "juce",
    "linux-audio",
-   "midi",
-   "music-production",
+   "midi-controller",
    "open-source",
-   "rme",
-   "totalmix"
+   "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:11:14Z",
+  "pushed": "2026-12-26T09:25:21Z",
   "release": [
-   "v0.9.5",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.5",
+   "v0.2.4",
+   "https://github.com/SpeakingColors/mx400-vst-linux/releases/tag/v0.2.4",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -997,15 +1175,6 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "PurrrEQ",
-  "description": "",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T09:02:00Z",
-  "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "modxm-controller-vst",
   "description": "MIDI controller plugin (VST3 and standalone) for the Yamaha MODX M: sends and receives its CC messages from your DAW. Early build.",
   "topics": [
@@ -1028,25 +1197,6 @@
   "release": [
    "v0.3.8",
    "https://github.com/SpeakingColors/modxm-controller-vst/releases/tag/v0.3.8",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "mx400-vst-linux",
-  "description": "Controller plugin for the MX400 on Linux. Early work in progress.",
-  "topics": [
-   "juce",
-   "linux-audio",
-   "midi-controller",
-   "open-source",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T08:51:47Z",
-  "release": [
-   "v0.2.3",
-   "https://github.com/SpeakingColors/mx400-vst-linux/releases/tag/v0.2.3",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -1116,139 +1266,6 @@
   "release": [
    "v0.4.4",
    "https://github.com/SpeakingColors/Cobalt8M-Controller-VST/releases/tag/v0.4.4",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "cat-ui",
-  "description": "Shared JUCE look and feel for the Studio 87 cat plugins: wood side cheeks, knobs, header, resizable from every corner and edge with locked aspect ratio.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "gui",
-   "juce",
-   "open-source",
-   "ui",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T17:30:02Z",
-  "release": null,
-  "shot": ""
- },
- {
-  "name": "NineLives",
-  "description": "",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:52:06Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/NineLives/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "multipawcompressor",
-  "description": "Free open source multiband compressor and limiter with multiband sidechain in one plugin (VST3), Linux first. Test build.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "limiter",
-   "linux-audio",
-   "multiband-compressor",
-   "music-production",
-   "open-source",
-   "sidechain",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:35:46Z",
-  "release": [
-   "v0.1.1",
-   "https://github.com/SpeakingColors/multipawcompressor/releases/tag/v0.1.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "clawshaper",
-  "description": "Multiband transient shaper with limiter (VST3).",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "limiter",
-   "linux-audio",
-   "multiband",
-   "music-production",
-   "open-source",
-   "transient-shaper",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:35:35Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/clawshaper/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Purrrstressor",
-  "description": "Free open source compressor plugin in the Distressor style (VST3) for Linux, Windows and macOS.",
-  "topics": [
-   "audio-plugin",
-   "compressor",
-   "cpp",
-   "dynamics",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "vst3",
-   "distressor"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:35:32Z",
-  "release": [
-   "v0.1.0",
-   "https://github.com/SpeakingColors/Purrrstressor/releases/tag/v0.1.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "JPurrr-8000",
-  "description": "Free open source JP-8000 style supersaw synth for trance (VST3 and standalone).",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "supersaw",
-   "synthesizer",
-   "trance",
-   "vst3",
-   "jp-8000"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:35:13Z",
-  "release": [
-   "v0.3.4",
-   "https://github.com/SpeakingColors/JPurrr-8000/releases/tag/v0.3.4",
    "true"
   ],
   "shot": "docs/screenshot.png"

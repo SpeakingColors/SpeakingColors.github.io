@@ -15,9 +15,9 @@ Free open source synth plugins for bass, leads, supersaws and wavetables.
 
 - [SupurrSaw](https://studio87.music/supurrrsaw-vst/): A big supersaw, hoover and acid synth for trance, hard dance and house.
 - [PurrOne](https://studio87.music/purrone/): A thick, smooth mono synth for fat basslines and singing leads. (test build)
-- [JPurrr-8000](https://studio87.music/jpurrr-8000/): A trance supersaw synth in the spirit of the Roland JP-8000. (test build)
+- [JPurrr-8000](https://studio87.music/jpurrr-8000/): A trance supersaw synth in the spirit of the Roland JP-8000.
 - [Whiskerwave](https://studio87.music/whiskerwave-vst/): A wavetable synth with morphing waves and a tool to sample your own gear. (test build)
-- [Kick Kitten](https://studio87.music/kickkitten/): Design your own trance, hardstyle and hardcore kicks, from the thump to the punch. (test build)
+- [Kick Kitten](https://studio87.music/kickkitten/): Design your own trance, hardstyle and hardcore kicks, from the thump to the punch.
 - [Pawphet-800](https://studio87.music/pawphet-800/): A cat-themed polyphonic analog-style synth in the spirit of the Pro-800 and Prophet-600. (test build)
 - [MeowPoly](https://studio87.music/meowpoly/): A four layer poly synth with wavetables, FM, 86 filter models and a physics pad.
 - [Meowdulator](https://studio87.music/meowdulator/): A six operator FM synth where every operator can also be a filter, folder, echo and more. (test build)
@@ -28,17 +28,17 @@ Compressors, limiters, transient shaping and EQ in classic and new styles.
 
 - [Apurrr2500](https://studio87.music/apurrr2500/): A stereo bus compressor for gluing a mix together. (test build)
 - [FetlinePounce](https://studio87.music/fetlinepounce/): Fast, punchy FET-style compression for drums, vocals, bass and buses. (test build)
-- [LapCat2A](https://studio87.music/lapcat2a/): Smooth optical-style leveling for vocals, bass and anything that should sit evenly. (test build)
+- [LapCat2A](https://studio87.music/lapcat2a/): Smooth optical-style leveling for vocals, bass and anything that should sit evenly.
 - [Furchild](https://studio87.music/furchild/): A warm stereo variable-mu tube compressor in the Fairchild style. (test build)
-- [Purrrstressor](https://studio87.music/purrrstressor/): A flexible compressor with a famous Nuke mode, inspired by the Distressor. (test build)
+- [Purrrstressor](https://studio87.music/purrrstressor/): A flexible compressor with a famous Nuke mode, inspired by the Distressor.
 - [PunchPaw](https://studio87.music/punchpaw/): Make kicks and drums hit harder with a limiter built for punch. (test build)
 - [Clawpressor](https://studio87.music/clawpressor-vst/): A four-band compressor and limiter with rhythmic gain patterns, tuned for house and hardstyle. (test build)
-- [MultiPaw Compressor](https://studio87.music/multipawcompressor/): Multiband compression and multiband sidechain in one plugin. (test build)
-- [Purrr Voice Channel](https://studio87.music/purrrvoicechannel/): A tube channel strip for voices: preamp, compressor, de-esser, gate and EQ in one. (test build)
-- [ClawShaper](https://studio87.music/clawshaper/): Shape the punch and the tail of your drums, band by band. (test build)
-- [Pawltec](https://studio87.music/pawltec/): A tube program EQ with big, smooth lows and highs, in the Pultec style. (test build)
+- [MultiPaw Compressor](https://studio87.music/multipawcompressor/): Multiband compression and multiband sidechain in one plugin.
+- [Purrr Voice Channel](https://studio87.music/purrrvoicechannel/): A tube channel strip for voices: preamp, compressor, de-esser, gate and EQ in one.
+- [ClawShaper](https://studio87.music/clawshaper/): Shape the punch and the tail of your drums, band by band.
+- [Pawltec](https://studio87.music/pawltec/): A tube program EQ with big, smooth lows and highs, in the Pultec style.
 - [CatRack](https://studio87.music/catrack/): A channel strip built from Studio 87's own effects: stack up to 12 in one window. (test build)
-- [Softer Paws](https://studio87.music/softerpaws/): A dynamic resonance suppressor that softens harsh, ringing frequencies. (test build)
+- [Softer Paws](https://studio87.music/softerpaws/): A dynamic resonance suppressor that softens harsh, ringing frequencies.
 - [PurrrEQ](https://studio87.music/purrreq/): One EQ for everything: dynamic bands, saturation per band and a big live display.
 - [Nine Lives](https://studio87.music/ninelives/): Mastering and audio repair in one plugin: an assistant matches your track to a target. (test build)
 
@@ -46,24 +46,25 @@ Compressors, limiters, transient shaping and EQ in classic and new styles.
 
 Warmth, grit, bass weight and loudness.
 
-- [Cat Crusher](https://studio87.music/catcrusher-vst/): Drive, crush and filter: tube, fold and hard-clip distortion in one plugin. (test build)
-- [Fat Cat](https://studio87.music/fatcat/): Thick saturation that keeps the dynamics of your sound. (test build)
-- [Meowbass](https://studio87.music/meowbass/): Make small speakers sound like they have deep bass. (test build)
-- [Meowximizer](https://studio87.music/meowximizer/): A three-band enhancer for weight, presence and air. (test build)
-- [Black Cat](https://studio87.music/blackcat/): A tube saturator and a six band tube EQ in one plugin. (test build)
-- [Clipper Claw](https://studio87.music/clipperclaw/): A clipper that shows what it cuts off, so you set loudness by eye and by ear. (test build)
+- [Cat Crusher](https://studio87.music/catcrusher-vst/): Drive, crush and filter: tube, fold and hard-clip distortion in one plugin.
+- [Fat Cat](https://studio87.music/fatcat/): Thick saturation that keeps the dynamics of your sound.
+- [Meowbass](https://studio87.music/meowbass/): Make small speakers sound like they have deep bass.
+- [Meowximizer](https://studio87.music/meowximizer/): A three-band enhancer for weight, presence and air.
+- [Black Cat](https://studio87.music/blackcat/): A tube saturator and a six band tube EQ in one plugin.
+- [Hot Paws Saturator](https://studio87.music/hotpaws/): Heat for every range: a multiband saturator with flames that show the truth.
+- [Clipper Claw](https://studio87.music/clipperclaw/): A clipper that shows what it cuts off, so you set loudness by eye and by ear.
 
 ## Space, rhythm and special effects
 
 Reverb, ducking, volume shaping, phase fixing and freeze effects.
 
-- [Purrrverb](https://studio87.music/purrrverb/): Shimmering reverbs and delays that glow. (test build)
-- [Cat Spacer](https://studio87.music/catspacer/): Carve space for a lead or vocal by ducking only the frequencies that clash. (test build)
-- [Scaredy Cat](https://studio87.music/scaredy-cat/): Draw volume curves for kick pumps, trance gates and chops. (test build)
-- [PhasePaw](https://studio87.music/phasepaw/): See whether your kick and bass fight each other, and fix it. (test build)
+- [Purrrverb](https://studio87.music/purrrverb/): Shimmering reverbs and delays that glow.
+- [Cat Spacer](https://studio87.music/catspacer/): Carve space for a lead or vocal by ducking only the frequencies that clash.
+- [Scaredy Cat](https://studio87.music/scaredy-cat/): Draw volume curves for kick pumps, trance gates and chops.
+- [PhasePaw](https://studio87.music/phasepaw/): See whether your kick and bass fight each other, and fix it.
 - [Hairball](https://studio87.music/hairball/): Freeze a sound, shred it into grains and turn it into something new. (test build)
-- [Tail Chaser](https://studio87.music/tailchaser/): Fades out the tails of reverbs, delays and room noise so your mix stays tight. (test build)
-- [Meow Flipper](https://studio87.music/meowflipper/): Builds a reverse reverb for you: a swell that lands exactly on your sound. (test build)
+- [Tail Chaser](https://studio87.music/tailchaser/): Fades out the tails of reverbs, delays and room noise so your mix stays tight.
+- [Meow Flipper](https://studio87.music/meowflipper/): Builds a reverse reverb for you: a swell that lands exactly on your sound.
 
 ## DJ and creative tools
 
@@ -71,7 +72,7 @@ Scratch, DJ decks, sample tools and generators.
 
 - [Scratch Cat FX](https://studio87.music/scratchcatfx-vst/): Scratch, brake and backspin the sound from your DAW. (test build)
 - [Scratch Cat Duo](https://studio87.music/scratchcatduo-vst/): Two DJ decks and a mixer in one plugin. (test build)
-- [Stretch Cat](https://studio87.music/stretch-cat-vst/): Change the speed without the pitch, or the pitch without the speed. (test build)
+- [Stretch Cat](https://studio87.music/stretch-cat-vst/): Change the speed without the pitch, or the pitch without the speed.
 - [Copycat](https://studio87.music/copycat-vst/): Hear a sound you love and find out how to rebuild it. (test build)
 - [AI Purrformer](https://studio87.music/ai-purrformer/): Sing badly, get a better voice back, on time and in key.
 
