@@ -1,5 +1,77 @@
 [
  {
+  "name": "SofterPaws",
+  "description": "Free open source dynamic resonance suppressor (VST3, Linux first): turns down harsh, ringing frequencies only while they ring, with a de-esser and an external key input. Design mockup. By Studio 87.",
+  "topics": [
+   "fx",
+   "resonance-suppressor",
+   "vst3",
+   "audio-plugin",
+   "free-vst",
+   "free-vst-plugins",
+   "linux-audio",
+   "music-production"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T08:09:57Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/SofterPaws/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T07:58:03Z",
+  "release": [
+   "v0.2.5",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.5",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "SupurrrSaw-VST",
+  "description": "SupurrSaw: free open source supersaw, hoover and acid synth. VST3 plugin and standalone for Linux, Windows and macOS. JP-8000 style supersaw, built-in FX, presets.",
+  "topics": [
+   "acid",
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "hardstyle",
+   "hoover",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "standalone",
+   "supersaw",
+   "synthesizer",
+   "trance",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T07:44:17Z",
+  "release": [
+   "v0.3.32",
+   "https://github.com/SpeakingColors/SupurrrSaw-VST/releases/tag/v0.3.32",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "whiskermix",
   "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
   "topics": [
@@ -21,24 +93,6 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "SofterPaws",
-  "description": "Free open source dynamic resonance suppressor (VST3, Linux first): turns down harsh, ringing frequencies only while they ring, with a de-esser and an external key input. Design mockup. By Studio 87.",
-  "topics": [
-   "fx",
-   "resonance-suppressor",
-   "vst3",
-   "audio-plugin",
-   "free-vst",
-   "free-vst-plugins",
-   "linux-audio",
-   "music-production"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T07:15:50Z",
-  "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "ClipperClaw",
   "description": "An audio clipper to help improve loudness",
   "topics": [],
@@ -48,27 +102,6 @@
    "v0.1.0",
    "https://github.com/SpeakingColors/ClipperClaw/releases/tag/v0.1.0",
    "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T06:55:02Z",
-  "release": [
-   "v0.2.5",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.5",
-   "false"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -105,35 +138,6 @@
    "v0.1.0",
    "https://github.com/SpeakingColors/TailChaser/releases/tag/v0.1.0",
    "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "SupurrrSaw-VST",
-  "description": "SupurrSaw: free open source supersaw, hoover and acid synth. VST3 plugin and standalone for Linux, Windows and macOS. JP-8000 style supersaw, built-in FX, presets.",
-  "topics": [
-   "acid",
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "hardstyle",
-   "hoover",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "standalone",
-   "supersaw",
-   "synthesizer",
-   "trance",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T06:37:28Z",
-  "release": [
-   "v0.3.31",
-   "https://github.com/SpeakingColors/SupurrrSaw-VST/releases/tag/v0.3.31",
-   "false"
   ],
   "shot": "docs/screenshot.png"
  },

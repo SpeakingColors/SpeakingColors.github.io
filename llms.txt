@@ -38,7 +38,7 @@ Compressors, limiters, transient shaping and EQ in classic and new styles.
 - [ClawShaper](https://studio87.music/clawshaper/): Shape the punch and the tail of your drums, band by band. (test build)
 - [Pawltec](https://studio87.music/pawltec/): A tube program EQ with big, smooth lows and highs, in the Pultec style. (test build)
 - [CatRack](https://studio87.music/catrack/): A channel strip built from Studio 87's own effects: stack up to 12 in one window. (test build)
-- [Softer Paws](https://studio87.music/softerpaws/): A dynamic resonance suppressor that softens harsh, ringing frequencies.
+- [Softer Paws](https://studio87.music/softerpaws/): A dynamic resonance suppressor that softens harsh, ringing frequencies. (test build)
 - [Nine Lives](https://studio87.music/ninelives/): Mastering and audio repair in one plugin: an assistant matches your track to a target. (test build)
 
 ## Saturation, distortion and tone
