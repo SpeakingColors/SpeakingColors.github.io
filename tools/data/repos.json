@@ -1,5 +1,83 @@
 [
  {
+  "name": "ClipperClaw",
+  "description": "An audio clipper to help improve loudness",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T06:51:13Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/ClipperClaw/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "MeowFlipper",
+  "description": "",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T06:49:39Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/MeowFlipper/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "TailChaser",
+  "description": "Free open source tail cleaner for mixes (VST3, Linux first): finds the tails of reverbs, delays and room noise and fades them out, band by band. Design mockup with a tested detection core. By Studio 87.",
+  "topics": [
+   "free-vst",
+   "free-vst-plugins",
+   "gate",
+   "linux-audio",
+   "linux-vst",
+   "music-production",
+   "music-production-studio",
+   "music-production-tools",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T06:49:38Z",
+  "release": [
+   "v0.1.0",
+   "https://github.com/SpeakingColors/TailChaser/releases/tag/v0.1.0",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "SupurrrSaw-VST",
+  "description": "SupurrSaw: free open source supersaw, hoover and acid synth. VST3 plugin and standalone for Linux, Windows and macOS. JP-8000 style supersaw, built-in FX, presets.",
+  "topics": [
+   "acid",
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "hardstyle",
+   "hoover",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "standalone",
+   "supersaw",
+   "synthesizer",
+   "trance",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T06:37:28Z",
+  "release": [
+   "v0.3.31",
+   "https://github.com/SpeakingColors/SupurrrSaw-VST/releases/tag/v0.3.31",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "gearupdater",
   "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
   "topics": [
@@ -12,23 +90,98 @@
    "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-25T10:42:27Z",
+  "pushed": "2026-12-26T06:20:33Z",
   "release": [
-   "v0.2.1",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.1",
+   "v0.2.5",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.5",
    "false"
   ],
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "Meowdulator",
-  "description": "FM Synth VST",
+  "name": "Streameowr",
+  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T08:00:38Z",
+  "pushed": "2026-12-26T06:05:40Z",
   "release": [
-   "v0.6.6",
-   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.6",
+   "v0.10.7",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.7",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T05:57:03Z",
+  "release": [
+   "v0.9.3",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.3",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Purrrverb",
+  "description": "Shimmer reverb and shimmer delay plugin (VST3 and standalone) for Linux, Windows and macOS, with a routing view. Plate, hall, shimmer and velvet reverbs. By Studio 87.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "delay",
+   "effects",
+   "free-vst",
+   "fx",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "reverb",
+   "shimmer-reverb",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T05:51:01Z",
+  "release": [
+   "v0.4.1",
+   "https://github.com/SpeakingColors/Purrrverb/releases/tag/v0.4.1",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "modxm-controller-vst",
+  "description": "MIDI controller plugin (VST3 and standalone) for the Yamaha MODX M: sends and receives its CC messages from your DAW. Early build.",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "midi",
+   "midi-controller",
+   "modx",
+   "music-production",
+   "open-source",
+   "synth-editor",
+   "vst3",
+   "yamaha"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T00:05:08Z",
+  "release": [
+   "v0.3.7",
+   "https://github.com/SpeakingColors/modxm-controller-vst/releases/tag/v0.3.7",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -52,10 +205,69 @@
    "wavetable-synth"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T07:49:43Z",
+  "pushed": "2026-12-25T23:27:58Z",
   "release": [
-   "v0.9.6",
-   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.6",
+   "v0.9.8",
+   "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.9.8",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "linux-ultranova-controller",
+  "description": "Controller plugin for the Novation UltraNova and MiniNova on Linux, with MIDI implementation notes (CC and NRPN maps).",
+  "topics": [
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "midi-controller",
+   "mininova",
+   "music-production",
+   "novation",
+   "nrpn",
+   "open-source",
+   "ultranova",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-25T22:27:03Z",
+  "release": [
+   "v0.8.4",
+   "https://github.com/SpeakingColors/linux-ultranova-controller/releases/tag/v0.8.4",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "mx400-vst-linux",
+  "description": "Controller plugin for the MX400 on Linux. Early work in progress.",
+  "topics": [
+   "juce",
+   "linux-audio",
+   "midi-controller",
+   "open-source",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-25T21:47:01Z",
+  "release": [
+   "v0.2.3",
+   "https://github.com/SpeakingColors/mx400-vst-linux/releases/tag/v0.2.3",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Meowdulator",
+  "description": "FM Synth VST",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-24T08:00:38Z",
+  "release": [
+   "v0.6.6",
+   "https://github.com/SpeakingColors/Meowdulator/releases/tag/v0.6.6",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -70,33 +282,6 @@
    "v0.8.0",
    "https://github.com/SpeakingColors/Meowpoly/releases/tag/v0.8.0",
    "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "modxm-controller-vst",
-  "description": "MIDI controller plugin (VST3 and standalone) for the Yamaha MODX M: sends and receives its CC messages from your DAW. Early build.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "midi",
-   "midi-controller",
-   "modx",
-   "music-production",
-   "open-source",
-   "synth-editor",
-   "vst3",
-   "yamaha"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T01:59:42Z",
-  "release": [
-   "v0.3.5",
-   "https://github.com/SpeakingColors/modxm-controller-vst/releases/tag/v0.3.5",
-   "true"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -154,46 +339,6 @@
   "shot": "docs/plugin-window.png"
  },
  {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-24T00:58:10Z",
-  "release": [
-   "v0.9.1",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.1",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "mx400-vst-linux",
-  "description": "Controller plugin for the MX400 on Linux. Early work in progress.",
-  "topics": [
-   "juce",
-   "linux-audio",
-   "midi-controller",
-   "open-source",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T23:59:10Z",
-  "release": [
-   "v0.2.2",
-   "https://github.com/SpeakingColors/mx400-vst-linux/releases/tag/v0.2.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "cat-ui",
   "description": "Shared JUCE look and feel for the Studio 87 cat plugins: wood side cheeks, knobs, header, resizable from every corner and edge with locked aspect ratio.",
   "topics": [
@@ -209,33 +354,6 @@
   "pushed": "2026-12-23T17:30:02Z",
   "release": null,
   "shot": ""
- },
- {
-  "name": "linux-ultranova-controller",
-  "description": "Controller plugin for the Novation UltraNova and MiniNova on Linux, with MIDI implementation notes (CC and NRPN maps).",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "midi-controller",
-   "mininova",
-   "music-production",
-   "novation",
-   "nrpn",
-   "open-source",
-   "ultranova",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T16:22:00Z",
-  "release": [
-   "v0.8.2",
-   "https://github.com/SpeakingColors/linux-ultranova-controller/releases/tag/v0.8.2",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
  },
  {
   "name": "stretch-cat-vst",
@@ -260,33 +378,6 @@
   "release": [
    "v0.3.0",
    "https://github.com/SpeakingColors/stretch-cat-vst/releases/tag/v0.3.0",
-   "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Purrrverb",
-  "description": "Shimmer reverb and shimmer delay plugin (VST3 and standalone) for Linux, Windows and macOS, with a routing view. Plate, hall, shimmer and velvet reverbs. By Studio 87.",
-  "topics": [
-   "audio-plugin",
-   "cpp",
-   "delay",
-   "effects",
-   "free-vst",
-   "fx",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "reverb",
-   "shimmer-reverb",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:54:02Z",
-  "release": [
-   "v0.3.0",
-   "https://github.com/SpeakingColors/Purrrverb/releases/tag/v0.3.0",
    "true"
   ],
   "shot": "docs/screenshot.png"
@@ -319,24 +410,6 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "ClipperClaw",
-  "description": "An audio clipper to help improve loudness",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:52:17Z",
-  "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "MeowFlipper",
-  "description": "",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:52:14Z",
-  "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "SofterPaws",
   "description": "Free open source dynamic resonance suppressor (VST3, Linux first): turns down harsh, ringing frequencies only while they ring, with a de-esser and an external key input. Design mockup. By Studio 87.",
   "topics": [
@@ -351,25 +424,6 @@
   ],
   "license": "GNU Affero General Public License v3.0",
   "pushed": "2026-12-23T15:52:12Z",
-  "release": null,
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "TailChaser",
-  "description": "Free open source tail cleaner for mixes (VST3, Linux first): finds the tails of reverbs, delays and room noise and fades them out, band by band. Design mockup with a tested detection core. By Studio 87.",
-  "topics": [
-   "free-vst",
-   "free-vst-plugins",
-   "gate",
-   "linux-audio",
-   "linux-vst",
-   "music-production",
-   "music-production-studio",
-   "music-production-tools",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:52:09Z",
   "release": null,
   "shot": "docs/screenshot.png"
  },
@@ -1212,48 +1266,6 @@
    "v0.1.0",
    "https://github.com/SpeakingColors/drumlogue-linux-controller/releases/tag/v0.1.0",
    "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "SupurrrSaw-VST",
-  "description": "SupurrSaw: free open source supersaw, hoover and acid synth. VST3 plugin and standalone for Linux, Windows and macOS. JP-8000 style supersaw, built-in FX, presets.",
-  "topics": [
-   "acid",
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "hardstyle",
-   "hoover",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "standalone",
-   "supersaw",
-   "synthesizer",
-   "trance",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-22T22:28:48Z",
-  "release": [
-   "v0.3.31",
-   "https://github.com/SpeakingColors/SupurrrSaw-VST/releases/tag/v0.3.31",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Streameowr",
-  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-18T01:54:47Z",
-  "release": [
-   "v0.10.6",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.6",
-   "false"
   ],
   "shot": "docs/screenshot.png"
  },

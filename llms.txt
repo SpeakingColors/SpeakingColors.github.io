@@ -50,7 +50,7 @@ Warmth, grit, bass weight and loudness.
 - [Meowbass](https://studio87.music/meowbass/): Make small speakers sound like they have deep bass. (test build)
 - [Meowximizer](https://studio87.music/meowximizer/): A three-band enhancer for weight, presence and air. (test build)
 - [Black Cat](https://studio87.music/blackcat/): A tube saturator and a six band tube EQ in one plugin. (test build)
-- [Clipper Claw](https://studio87.music/clipperclaw/): A clipper that shows what it cuts off, so you set loudness by eye and by ear.
+- [Clipper Claw](https://studio87.music/clipperclaw/): A clipper that shows what it cuts off, so you set loudness by eye and by ear. (test build)
 
 ## Space, rhythm and special effects
 
@@ -61,8 +61,8 @@ Reverb, ducking, volume shaping, phase fixing and freeze effects.
 - [Scaredy Cat](https://studio87.music/scaredy-cat/): Draw volume curves for kick pumps, trance gates and chops. (test build)
 - [phasepaw](https://studio87.music/phasepaw/): See whether your kick and bass fight each other, and fix it.
 - [Hairball](https://studio87.music/hairball/): Freeze a sound, shred it into grains and turn it into something new. (test build)
-- [Tail Chaser](https://studio87.music/tailchaser/): Fades out the tails of reverbs, delays and room noise so your mix stays tight.
-- [Meow Flipper](https://studio87.music/meowflipper/): Builds a reverse reverb for you: a swell that lands exactly on your sound.
+- [Tail Chaser](https://studio87.music/tailchaser/): Fades out the tails of reverbs, delays and room noise so your mix stays tight. (test build)
+- [Meow Flipper](https://studio87.music/meowflipper/): Builds a reverse reverb for you: a swell that lands exactly on your sound. (test build)
 
 ## DJ and creative tools
 

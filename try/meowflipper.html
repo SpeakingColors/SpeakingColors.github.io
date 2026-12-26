@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Meow Flipper, Studio 87 design mockup v5.2</title>
+<title>Meow Flipper, Studio 87 design mockup v5.3</title>
 <style>
 :root{
   --ground:#0b0b0d;--panel:#15161a;--panel2:#1c1d22;--line:#2b2d34;--display:#06080a;--grid:#1b2523;
@@ -181,7 +181,7 @@ footer .z .btn{padding:0 6px;font-size:13px;font-family:var(--fm);text-transform
   <div id="ui">
     <header>
       <svg class="logo" viewBox="-232 -22 464 440" aria-label="Studio 87 cat"><path d="M-210 0 L-81 74 Q0 40 81 74 L210 0 L208 185 C200 300 105 365 0 395 C-105 365 -200 300 -208 185 Z" fill="#0E0D0C" stroke="#F4EFE6" stroke-width="12" stroke-linejoin="round"/><path d="M153 164 C105 153 50 193 33 243 C88 255 144 223 153 164 Z" fill="#F4EFE6"/><path d="M-153 164 C-105 153 -50 193 -33 243 C-88 255 -144 223 -153 164 Z" fill="#F4EFE6"/></svg>
-      <div class="brand"><b id="prod">MEOW FLIPPER</b><i>STUDIO 87</i></div>
+      <div class="brand"><b id="prod">MEOW FLIPPER</b><i>STUDIO 87 &nbsp; v0.1.0</i></div>
       <div class="sp"></div>
       <div class="pm" data-tip="Presets. Prev and next step through the list. Double click the name to rename. Save keeps your own copy; factory presets are never overwritten.">
         <button class="btn sm" id="pPrev">&#9664;</button>
@@ -202,13 +202,13 @@ footer .z .btn{padding:0 6px;font-size:13px;font-family:var(--fm);text-transform
       <div id="disps">
         <div class="disp"><div class="dt">Incoming sound <span id="srcinfo"></span></div>
           <div class="cv" id="cvA" data-tip="The sound you dropped in or captured. Drag a wav onto this display to load it. It is drawn where it will land in the result, so you can see the swell arriving before it."><canvas id="aBase"></canvas><canvas id="aOver"></canvas><div id="dropmsg">DROP A SOUND HERE</div></div></div>
-        <div class="disp"><div class="dt">Reverse reverb result <span id="resinfo"></span><span class="seg" id="vsel" data-tip="Show the result waveform, the big EQ view or the pitch view."><button class="btn sm on" id="vW">Wave</button><button class="btn sm" id="vE">EQ</button><button class="btn sm" id="vP">Pitch</button></span><span id="vhint" style="margin-left:auto;color:var(--selt)">&#9834; drag the waveform out to a track</span></div>
+        <div class="disp"><div class="dt">Reverse reverb result <span id="resinfo"></span><span class="seg" id="vsel" data-tip="Show the result waveform, the big EQ view or the pitch view."><button class="btn sm on" id="vW">Wave</button><button class="btn sm" id="vE">EQ</button><button class="btn sm" id="vP">Pitch</button></span><span id="vhint" style="margin-left:auto;color:var(--selt)">&#9834; drag the waveform out to a track</span><button class="btn sm" id="saveWav" style="margin-left:8px;font-size:10px;padding:1px 6px" data-tip="Saves the result as a wav file where you want it.">Save wav</button></div>
           <div class="cv" id="cvB" data-tip="The finished reverse reverb: the swell builds up and lands on your sound. It redraws whenever you move a knob. Click to move the play position. Drag the waveform itself onto a track in your DAW to drop it there as a wav."><canvas id="bBase"></canvas><canvas id="bOver"></canvas><canvas id="eqBig"></canvas><canvas id="pBig"></canvas><div id="pCtl"><div id="pKn"></div><div class="pl">APPLIES TO</div><select class="tsel" id="ptg" data-tip="Pitch target. Wet only (default): pitch just the swell, your hit stays as it is. Both: the whole result. Dry only: just the hit."></select><button class="btn sm" id="pFlat" data-tip="Reset the pitch line to flat (0 ct). The Pitch knob is kept.">Flat</button></div></div></div>
       </div>
       <div id="meters" data-tip="Input and output level in dB. Blue is safe, purple is the warning zone, pink is clipping."><canvas id="mc"></canvas></div>
     </div>
     <div id="bottom"></div>
-    <footer><span>Studio 87 &middot; Meow Flipper v5.2 design mockup</span><span class="sp"></span><span class="z"><button class="btn" id="zm">-</button> <button class="btn" id="zp">+</button> <button class="btn" id="zf">100%</button></span><span id="szr">1120 x 610</span></footer>
+    <footer><span>Studio 87 &middot; Meow Flipper v5.3 design mockup</span><span class="sp"></span><span class="z"><button class="btn" id="zm">-</button> <button class="btn" id="zp">+</button> <button class="btn" id="zf">100%</button></span><span id="szr">1120 x 610</span></footer>
   </div>
 </div>
 </div></div>
@@ -218,7 +218,7 @@ footer .z .btn{padding:0 6px;font-size:13px;font-family:var(--fm);text-transform
 <input type="file" id="impIn" accept=".json,application/json" style="display:none">
 <script>
 "use strict";
-const PRODUCT="Meow Flipper", VER="v5.2";
+const PRODUCT="Meow Flipper", VER="v5.3";
 const DW=1120, DH=610;
 let fs=44100;
 const $=s=>document.querySelector(s);
@@ -357,7 +357,7 @@ function cell(id,selId){const w=document.createElement("div");w.className="kc";w
    <button class="btn sm" id="cap" style="flex:1" data-tip="Capture: records the audio on the track the plugin sits on while the DAW plays, then builds the reverse reverb. In this mockup it records the test sound.">&#9679; Capture</button>
    <button class="btn sm" id="load" data-tip="Load a sound file. You can also drop a file on the top display.">Load</button>
   </div>
-  <div id="testrow" data-tip="Preview rig for this mockup only, not part of the plugin. Picks a built-in sound to test with."><span>TEST</span><select class="btn" id="testSel"><option>Snare</option><option>Clap</option><option>Vocal Ahh</option><option>Synth stab</option><option>Kick</option><option>Hat</option></select></div>`;
+  <div id="testrow" data-tip="Built-in sounds to try it with. Your own sound replaces them."><span>TRY</span><select class="btn" id="testSel"><option>Snare</option><option>Clap</option><option>Vocal Ahh</option><option>Synth stab</option><option>Kick</option><option>Hat</option></select></div>`;
   b.appendChild(tp);
   // shared 2-row knob grid: row 1, caption band, row 2 (same heights in every panel)
   const put=(g,el,row,col)=>{el.style.gridRow=row;el.style.gridColumn=col;g.appendChild(el)};
@@ -704,7 +704,7 @@ function render(){
   const k=p.swell,tg=p.eqtg|0,eqs=eqSections();
   for(let t=0;t<M;t++){
     const u=t/M;let g=1;
-    if(k>0)g=Math.pow(u,k/25);else if(k<0)g=1-Math.pow(1-u,-k/25);
+    if(k>0)g=Math.pow(u,k/25);else if(k<0)g=Math.pow(10,-k/100*1.5*(1-u)); /* lifts the early part, no jump at zero */
     out[0][t]=wl[M-1-t]*wetG*g;out[1][t]=wr[M-1-t]*wetG*g;
   }
   const off=M-L+gapS; // where the dry hit starts
@@ -908,6 +908,7 @@ function wavBlob(){
   return new Blob([buf],{type:"audio/wav"});
 }
 let wavUrl=null;
+$("#saveWav").onclick=()=>{if(!RES)return;const a=document.createElement("a");a.href=URL.createObjectURL(wavBlob());a.download=wavName();a.click()};
 function wavName(){return(SRC?SRC.name.replace(/[^\w\-]+/g,"_"):"sound")+"_reverse_reverb.wav"}
 const cvBel=$("#cvB");cvBel.setAttribute("draggable","true");
 cvBel.addEventListener("dragstart",e=>{if(!RES||EQV||PV){e.preventDefault();return}if(wavUrl)URL.revokeObjectURL(wavUrl);wavUrl=URL.createObjectURL(wavBlob());e.dataTransfer.effectAllowed="copy";e.dataTransfer.setData("DownloadURL","audio/wav:"+wavName()+":"+wavUrl);
@@ -917,18 +918,18 @@ cvBel.addEventListener("dragstart",e=>{if(!RES||EQV||PV){e.preventDefault();retu
 const FACT={
  "Classic Snare Swell":{test:"Snare",p:{tail:2.2,damp:45,gap:0,lcut:150,wet:0,dry:0}},
  "Short Tight Rush":{test:"Clap",p:{tail:0.7,size:60,damp:30,lcut:200,gap:10,swell:-30}},
- "Big Vocal Rush":{test:"Vocal Ahh",p:{tail:4.5,size:140,damp:55,diff:85,lcut:250,wet:-3,gap:20,p2f:8000,p2g:2}},
- "Hardstyle Reverse Rush":{test:"Kick",p:{tail:1.4,size:90,damp:20,lcut:300,swell:35,gap:0,drive:30,trans:25,wet:2}},
- "Dirty Fuzz Rise":{test:"Synth stab",p:{tail:3.2,damp:35,lcut:180,swell:20,fuzz:55,drive:20,p2f:8000,p2g:-2,gap:40}},
+ "Big Vocal Rush":{test:"Vocal Ahh",p:{tail:4.5,size:140,damp:55,diff:85,lcut:250,wet:-5,gout:-6,gap:20,p2f:8000,p2g:2}},
+ "Hardstyle Reverse Rush":{test:"Kick",p:{tail:1.4,size:90,damp:20,lcut:300,swell:35,gap:0,drive:30,trans:25,wet:2,gout:5}},
+ "Dirty Fuzz Rise":{test:"Synth stab",p:{tail:3.2,damp:35,lcut:180,swell:20,fuzz:55,drive:20,p2f:8000,p2g:-2,gout:6,gap:40}},
  "Echo Chase":{test:"Hat",p:{tail:1.8,damp:50,dmix:45,dfb:55,dsync:1,dnote:7,gap:0}},
  "Echo First Wash":{test:"Clap",p:{order:2,dmix:50,dfb:45,dsync:1,dnote:5,tail:2.4,lcut:180}},
- "Shimmer Vocal Rise":{test:"Vocal Ahh",p:{rtype:4,tail:4,size:130,damp:35,diff:80,lcut:300,wet:-2,gap:15}},
+ "Shimmer Vocal Rise":{test:"Vocal Ahh",p:{rtype:4,tail:4,size:130,damp:35,diff:80,lcut:300,wet:-4,gout:-6,gap:15}},
  "Plate Snare Suck":{test:"Snare",p:{rtype:1,tail:1.6,damp:25,diff:90,lcut:180}},
  "Lexicat Clap Bloom":{test:"Clap",p:{rtype:3,tail:3,size:120,damp:45,lcut:200}},
  "Tape Echo Swell":{test:"Synth stab",p:{etype:1,dmix:40,dfb:55,dsync:1,dnote:7,order:2,tail:2.4}},
  "Room Kick Rush":{test:"Kick",p:{rtype:2,tail:0.9,damp:30,lcut:350,swell:20}},
  "Bar Sync Swell":{test:"Snare",p:{tsync:1,tnote:4,damp:40,lcut:150}},
- "Pitch Dive Rise":{test:"Vocal Ahh",p:{tail:3,size:130,lcut:250,penv:[[0,-1200],[0.85,0],[1,0]]}},
+ "Pitch Dive Rise":{test:"Vocal Ahh",p:{tail:3,size:130,lcut:250,wet:-2,gout:-6,penv:[[0,-1200],[0.85,0],[1,0]]}},
  "Swell Only (no dry)":{test:"Snare",p:{tail:2.6,dry:-60,damp:40,lcut:140}}
 };
 let user=lsGet("rr_user",{});let curName="Classic Snare Swell";
