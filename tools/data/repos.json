@@ -1,14 +1,74 @@
 [
  {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T07:36:10Z",
+  "release": [
+   "v0.9.4",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.4",
+   "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "SofterPaws",
+  "description": "Free open source dynamic resonance suppressor (VST3, Linux first): turns down harsh, ringing frequencies only while they ring, with a de-esser and an external key input. Design mockup. By Studio 87.",
+  "topics": [
+   "fx",
+   "resonance-suppressor",
+   "vst3",
+   "audio-plugin",
+   "free-vst",
+   "free-vst-plugins",
+   "linux-audio",
+   "music-production"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T07:15:50Z",
+  "release": null,
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "ClipperClaw",
   "description": "An audio clipper to help improve loudness",
   "topics": [],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T06:51:13Z",
+  "pushed": "2026-12-26T06:57:27Z",
   "release": [
    "v0.1.0",
    "https://github.com/SpeakingColors/ClipperClaw/releases/tag/v0.1.0",
    "true"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-26T06:55:02Z",
+  "release": [
+   "v0.2.5",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.5",
+   "false"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -78,27 +138,6 @@
   "shot": "docs/screenshot.png"
  },
  {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T06:20:33Z",
-  "release": [
-   "v0.2.5",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.5",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
   "name": "Streameowr",
   "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
   "topics": [],
@@ -108,27 +147,6 @@
    "v0.10.7",
    "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.7",
    "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-26T05:57:03Z",
-  "release": [
-   "v0.9.3",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.3",
-   "true"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -407,24 +425,6 @@
    "https://github.com/SpeakingColors/Furchild/releases/tag/v0.1.0",
    "true"
   ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "SofterPaws",
-  "description": "Free open source dynamic resonance suppressor (VST3, Linux first): turns down harsh, ringing frequencies only while they ring, with a de-esser and an external key input. Design mockup. By Studio 87.",
-  "topics": [
-   "fx",
-   "resonance-suppressor",
-   "vst3",
-   "audio-plugin",
-   "free-vst",
-   "free-vst-plugins",
-   "linux-audio",
-   "music-production"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-23T15:52:12Z",
-  "release": null,
   "shot": "docs/screenshot.png"
  },
  {

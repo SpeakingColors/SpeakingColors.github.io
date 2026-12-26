@@ -19,7 +19,7 @@ Free open source synth plugins for bass, leads, supersaws and wavetables.
 - [Whiskerwave](https://studio87.music/whiskerwave-vst/): A wavetable synth with morphing waves and a tool to sample your own gear. (test build)
 - [Kick Kitten](https://studio87.music/kickkitten/): Design your own trance, hardstyle and hardcore kicks, from the thump to the punch. (test build)
 - [Pawphet-800](https://studio87.music/pawphet-800/): A cat-themed polyphonic analog-style synth in the spirit of the Pro-800 and Prophet-600. (test build)
-- [MeowPoly](https://studio87.music/meowpoly/): A four layer poly synth with wavetables, FM, 75 filter models and a physics pad.
+- [MeowPoly](https://studio87.music/meowpoly/): A four layer poly synth with wavetables, FM, 86 filter models and a physics pad.
 - [Meowdulator](https://studio87.music/meowdulator/): A six operator FM synth where every operator can also be a filter, folder, echo and more. (test build)
 
 ## Compressors, limiters and EQ
@@ -97,15 +97,15 @@ A calmer home screen for your TV.
 Control your hardware synths from your DAW on Linux.
 
 - [Novation Peak controller](https://studio87.music/linux-peak-controller/): Edit and automate your Novation Peak from your DAW. (test build)
-- [Novation UltraNova controller](https://studio87.music/linux-ultranova-controller/): Edit your Novation UltraNova or MiniNova from your DAW on Linux. (test build)
+- [Novation UltraNova controller](https://studio87.music/linux-ultranova-controller/): Edit, store and automate your Novation UltraNova from your DAW. (test build)
 - [Korg minilogue xd controller](https://studio87.music/minilogue-xd-controller/): Edit and automate your Korg minilogue xd from your DAW. (test build)
 - [Korg drumlogue controller](https://studio87.music/drumlogue-linux-controller/): Edit and automate your Korg drumlogue from your DAW on Linux. (test build)
 - [Behringer JT-4000 controller](https://studio87.music/jt4000-vst/): Edit and automate your Behringer JT-4000 Micro from your DAW. (test build)
 - [Behringer PRO VS Mini controller](https://studio87.music/provsmini-vst/): A controller for the Behringer PRO VS Mini vector synth, in planning.
-- [Yamaha MODX M controller](https://studio87.music/modxm-controller-vst/): Edit and automate your Yamaha MODX M from your DAW. (test build)
-- [MX400 controller](https://studio87.music/mx400-vst-linux/): Control your Lexicon MX400 effects unit from your DAW. (test build)
+- [Yamaha MODX M controller](https://studio87.music/modxm-controller-vst/): Edit, play, automate and store everything in your Yamaha MODX M from your DAW. (test build)
+- [MX400 controller](https://studio87.music/mx400-vst-linux/): Control, back up and automate your Lexicon MX400 from your DAW. (test build)
 - [M-VAVE FM-1 controller](https://studio87.music/mwave-fm1-linux-vst/): A controller for the M-VAVE FM-1 on Linux, early work in progress.
-- [Modal Cobalt8M controller](https://studio87.music/cobalt8m-controller-vst/): Edit and automate your Modal Cobalt8M from your DAW. (test build)
+- [Modal Cobalt8M controller](https://studio87.music/cobalt8m-controller-vst/): Your Modal Cobalt8M inside your DAW, with its whole preset memory. (test build)
 
 ## Recipe book
 
