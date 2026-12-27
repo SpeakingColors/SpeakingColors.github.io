@@ -190,8 +190,8 @@ COPY = {
  "points": ["Cut, trim, fade, gain, normalise, reverse, undo and save WAV", "Pitch pages for single voices and leads", "A sampler with effects you play from MIDI", "Plugin and standalone"]},
 "CATalog": {
  "tagline": "Find the right sample fast: scan, search, tag, rate and preview.",
- "about": "CATalog scans your sample folders and lets you search, tag, rate, favourite and listen, either as a standalone app or as a plugin inside your DAW.",
- "points": ["Scan your sample folders", "Search, tag, rate and favourite", "Preview samples", "Standalone or plugin"]},
+ "about": "CATalog scans your sample folders and lets you search, tag, rate, favourite and listen, as an app or inside your DAW. It comes as an instrument for its own track (the keys play the selected sample) and as CATalog FX, an effect you can keep on any track or the master: your sound goes through untouched and the preview is added on top.",
+ "points": ["Scan your sample folders", "Search, tag, rate and favourite", "Preview at any pitch or at your song's tempo", "Instrument, effect and standalone app"]},
 "whiskerscope": {
  "tagline": "See your sound: scope, spectrum and frequency analyser.",
  "about": "Whisker Scope shows what your audio is doing with a scope, a spectrum and a frequency analyser, as a plugin or as its own app.",
