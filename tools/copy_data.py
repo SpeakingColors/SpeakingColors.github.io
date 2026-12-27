@@ -126,9 +126,9 @@ COPY = {
  "about": "Meowximizer is a sonic enhancer: shape the bass contour, lift the mids and highs, add air, squeeze the sound OTT-style, and finish with light saturation and an output limiter.",
  "points": ["Three bands: low contour and bass, mid and high lift, air", "Optional OTT-style squeeze", "Light saturation", "Output limiter"]},
 "HotPaws": {
- "tagline": "Heat for every range: a multiband saturator with flames that show the truth.",
- "about": "Hot Paws Saturator splits your sound into up to six ranges and gives each one its own style and amount of heat, from soft tape to screaming fold. Let the beat of your song or the level push the drive, and keep the volume steady while the colour changes.",
- "points": ["Up to six ranges, split and moved right on the display", "Ten styles: Tape, Tube, Hot Tube, Iron, Crunch, Fuzz, Fold, Mirror, Octave and Crush", "Dynamics, width, tone and tuned feedback per range", "Movement in time with your song or by level", "Same level keeps the loudness, so you hear the colour"]},
+ "tagline": "Heat for every band: a multiband saturator with flames that show the truth.",
+ "about": "Hot Paws Saturator splits your sound into up to twelve bands and gives each one its own style and amount of heat, from clean warmth over tape and tubes to screaming distortion. Let the beat of your song or the level push the drive, and keep the volume steady while the colour changes.",
+ "points": ["1 to 12 bands, split and moved right on the display, with a right click menu", "48 styles in 12 types: clean, analog, digital, tape, tubes, transistors, clippers, distortion, fuzz, folders and lo-fi", "Dynamics, width, Turbo, tone and tuned feedback per band", "Movement in time with your song or by level, with Surge for a burst on every move", "Auto gain keeps the loudness, so you hear the colour"]},
 # ---------------- Space, rhythm and special effects
 "Purrrverb": {
  "tagline": "Shimmering reverbs and delays that glow.",
@@ -147,9 +147,9 @@ COPY = {
  "about": "PhasePaw listens to your kick and your bass together and shows where they push in the same direction and where they cancel out. Press Auto Align and it finds the timing and phase that keep the most low end.",
  "points": ["Shows live how kick and bass add up or cancel", "Auto Align finds the best timing and phase", "Flip, time shift and phase, for the whole sound or per band", "Works on the bass track or on the kick track"]},
 "PurrrEQ": {
- "tagline": "One EQ for everything: dynamic bands, saturation per band and a big live display.",
- "about": "PurrrEQ is a parametric EQ where every band can also react to the sound and add its own colour. Boost, cut, notch or shelve, let a band move only when it is needed, and add warmth in just that range.",
- "points": ["Eight shapes, slopes from 6 to 96 dB per octave", "Dynamic bands that work above or below a level", "Saturation per band", "Stereo, left, right, mid or side per band", "Sniff finds ringing tones for you"]},
+ "tagline": "Everything in one EQ: curves, dynamics, colour and saturation in every band.",
+ "about": "PurrrEQ is an equaliser where every dot can have its own type of EQ: linear phase for the low cut, tube for the mids, butter for smooth highs. Every band can also react to the level, add saturation, and make its range narrower or wider.",
+ "points": ["24 bands, 8 shapes, up to 96 dB per octave", "Eight types of EQ per dot: clean, linear phase, analog, tube, transformer, butter, passive and digital", "Dynamics on every shape, saturation and stereo width per band", "Sniff finds what sticks out and suggests soft cuts, as strong as you like", "Peaks shows dB, note and frequency while the sound plays"]},
 "hairball": {
  "tagline": "Freeze a sound, shred it into grains and turn it into something new.",
  "about": "Hairball is a grain-based sound transformer for dance, house, UK hardcore and hardstyle. Freeze any audio, play it from your keyboard like a new instrument, and mangle it with grain controls, pitch envelopes and glide. It works as an instrument or as an effect.",
