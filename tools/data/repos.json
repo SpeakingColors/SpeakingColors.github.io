@@ -1,5 +1,39 @@
 [
  {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-27T05:53:57Z",
+  "release": [
+   "v0.2.7",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.7",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "Streameowr",
+  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
+  "topics": [],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-27T04:03:04Z",
+  "release": [
+   "v0.10.8",
+   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.8",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "linux-peak-controller",
   "description": "Controller plugin (VST3 and standalone) for the Novation Peak, built for Linux first: sends and receives CC and NRPN messages. Early build.",
   "topics": [
@@ -130,40 +164,6 @@
   "release": [
    "v0.2.0",
    "https://github.com/SpeakingColors/CATalog/releases/tag/v0.2.0",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "Streameowr",
-  "description": "A streaming specialized kind of virtual mixer. Linux, Windows, MacOS",
-  "topics": [],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-27T03:46:45Z",
-  "release": [
-   "v0.10.7",
-   "https://github.com/SpeakingColors/Streameowr/releases/tag/v0.10.7",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-27T03:43:22Z",
-  "release": [
-   "v0.2.7",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.7",
    "false"
   ],
   "shot": "docs/screenshot.png"
