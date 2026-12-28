@@ -1,5 +1,47 @@
 [
  {
+  "name": "gearupdater",
+  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
+  "topics": [
+   "cpp",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "plugin-manager",
+   "updater"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-28T11:42:10Z",
+  "release": [
+   "v0.2.7",
+   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.7",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-28T06:11:27Z",
+  "release": [
+   "v0.9.13",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.13",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
   "name": "HotPaws",
   "description": "",
   "topics": [],
@@ -21,27 +63,6 @@
   "release": [
    "v0.2.1",
    "https://github.com/SpeakingColors/PurrrEQ/releases/tag/v0.2.1",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-28T02:53:47Z",
-  "release": [
-   "v0.9.10",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.10",
    "false"
   ],
   "shot": "docs/screenshot.png"
@@ -69,27 +90,6 @@
   "release": [
    "v0.8.8",
    "https://github.com/SpeakingColors/linux-ultranova-controller/releases/tag/v0.8.8",
-   "false"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "gearupdater",
-  "description": "Launcher for Studio 87 software: browse, download, install and update every plugin and app in one place, no GitHub hunting.",
-  "topics": [
-   "cpp",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "plugin-manager",
-   "updater"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-28T01:16:07Z",
-  "release": [
-   "v0.2.7",
-   "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.7",
    "false"
   ],
   "shot": "docs/screenshot.png"
