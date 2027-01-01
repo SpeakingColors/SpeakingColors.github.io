@@ -12,10 +12,58 @@
    "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-31T06:35:44Z",
+  "pushed": "2027-01-01T07:04:23Z",
   "release": [
    "v0.2.7",
    "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.7",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "CATalog",
+  "description": "Sample manager for your studio (standalone and VST3): scan sample folders, search, tag, rate, favourite and preview. Early, free and open source.",
+  "topics": [
+   "audio-library",
+   "audio-plugin",
+   "cpp",
+   "free-vst",
+   "juce",
+   "linux-audio",
+   "music-production",
+   "open-source",
+   "sample-browser",
+   "sample-library",
+   "sample-manager",
+   "tagging",
+   "vst3"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2027-01-01T04:07:22Z",
+  "release": [
+   "v0.4.0",
+   "https://github.com/SpeakingColors/CATalog/releases/tag/v0.4.0",
+   "false"
+  ],
+  "shot": "docs/screenshot.png"
+ },
+ {
+  "name": "whiskermix",
+  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
+  "topics": [
+   "audio-mixer",
+   "linux-audio",
+   "midi",
+   "music-production",
+   "open-source",
+   "rme",
+   "totalmix"
+  ],
+  "license": "GNU Affero General Public License v3.0",
+  "pushed": "2026-12-31T22:05:56Z",
+  "release": [
+   "v0.9.16",
+   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.16",
    "false"
   ],
   "shot": "docs/screenshot.png"
@@ -44,27 +92,6 @@
    "v0.10.1",
    "https://github.com/SpeakingColors/Whiskerwave-vst/releases/tag/v0.10.1",
    "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "whiskermix",
-  "description": "TotalMix-style mixer and studio hub for Linux: RME Digiface USB control, MIDI hub, Pulse 16 support and built-in FX. Design phase.",
-  "topics": [
-   "audio-mixer",
-   "linux-audio",
-   "midi",
-   "music-production",
-   "open-source",
-   "rme",
-   "totalmix"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-30T03:36:16Z",
-  "release": [
-   "v0.9.15",
-   "https://github.com/SpeakingColors/whiskermix/releases/tag/v0.9.15",
-   "false"
   ],
   "shot": "docs/screenshot.png"
  },
@@ -239,33 +266,6 @@
    "v0.1.1",
    "https://github.com/SpeakingColors/minilogue-xd-controller/releases/tag/v0.1.1",
    "true"
-  ],
-  "shot": "docs/screenshot.png"
- },
- {
-  "name": "CATalog",
-  "description": "Sample manager for your studio (standalone and VST3): scan sample folders, search, tag, rate, favourite and preview. Early, free and open source.",
-  "topics": [
-   "audio-library",
-   "audio-plugin",
-   "cpp",
-   "free-vst",
-   "juce",
-   "linux-audio",
-   "music-production",
-   "open-source",
-   "sample-browser",
-   "sample-library",
-   "sample-manager",
-   "tagging",
-   "vst3"
-  ],
-  "license": "GNU Affero General Public License v3.0",
-  "pushed": "2026-12-27T03:49:55Z",
-  "release": [
-   "v0.2.0",
-   "https://github.com/SpeakingColors/CATalog/releases/tag/v0.2.0",
-   "false"
   ],
   "shot": "docs/screenshot.png"
  },
