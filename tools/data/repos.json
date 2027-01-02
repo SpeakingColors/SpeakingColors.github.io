@@ -12,7 +12,7 @@
    "updater"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2027-01-01T07:04:23Z",
+  "pushed": "2027-01-02T06:35:15Z",
   "release": [
    "v0.2.7",
    "https://github.com/SpeakingColors/gearupdater/releases/tag/v0.2.7",
@@ -39,10 +39,10 @@
    "vst3"
   ],
   "license": "GNU Affero General Public License v3.0",
-  "pushed": "2027-01-01T04:07:22Z",
+  "pushed": "2027-01-01T18:12:37Z",
   "release": [
-   "v0.4.0",
-   "https://github.com/SpeakingColors/CATalog/releases/tag/v0.4.0",
+   "v0.4.1",
+   "https://github.com/SpeakingColors/CATalog/releases/tag/v0.4.1",
    "false"
   ],
   "shot": "docs/screenshot.png"
